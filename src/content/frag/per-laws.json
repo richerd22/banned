@@ -1,0 +1,352 @@
+[
+ {
+  "law": "Jukebox and TV license",
+  "place": "Boston",
+  "status": "Local rule",
+  "topic": "Shows",
+  "year": "Not stated",
+  "cite": "Boston annual entertainment license, under G.L. c. 140, s. 183A",
+  "says": "Businesses need a city license for jukeboxes, televisions, piped-in music, dart boards and ping pong tables as well as bands and DJs.",
+  "source_url": "https://www.boston.gov/permitting/permits/annual-entertainment-license"
+ },
+ {
+  "law": "Entertainment license for bars and restaurants",
+  "place": "Massachusetts",
+  "status": "On the books",
+  "topic": "Shows",
+  "year": "1981 (rewritten)",
+  "cite": "G.L. c. 140, s. 183A; St. 1981, c. 694",
+  "says": "A concert, dance, exhibition, cabaret or public show at a licensed business needs a local license. A federal judge struck down the older wording in 1981 and the Legislature rewrote it that year.",
+  "source_url": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXX/Chapter140/Section183A"
+ },
+ {
+  "law": "License for ticketed public shows",
+  "place": "Massachusetts",
+  "status": "On the books",
+  "topic": "Shows",
+  "year": "Not stated",
+  "cite": "G.L. c. 140, s. 181",
+  "says": "The mayor or select board licenses paid shows and can refuse only over nuisance or public health, safety or order. A movie theater license fee is capped at $500.",
+  "source_url": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXX/Chapter140/Section181"
+ },
+ {
+  "law": "Stage effects permit",
+  "place": "Boston",
+  "status": "Local rule",
+  "topic": "Shows",
+  "year": "Not stated",
+  "cite": "Boston Fire Department special effects permit",
+  "says": "Special effects in theater, movies, concerts or private functions go through the Fire Department. The form does not mention fog, smoke or haze.",
+  "source_url": "https://boston.gov/departments/fire-prevention/special-hazards-permit-applications-and-guides"
+ },
+ {
+  "law": "Fog and haze on film sets",
+  "place": "Massachusetts",
+  "status": "On the books",
+  "topic": "Shows",
+  "year": "Not stated",
+  "cite": "527 CMR 1.00, s. 32.2.2(2)",
+  "says": "Soundstages and approved production facilities need a local fire department permit to use fog and haze.",
+  "source_url": "https://www.mass.gov/doc/motion-picture-tv-production-fire-safety-requirements/download"
+ },
+ {
+  "law": "No indoor pyrotechnics in nightclubs",
+  "place": "Massachusetts",
+  "status": "On the books",
+  "topic": "Shows",
+  "year": "Not stated",
+  "cite": "527 CMR 1.00, ss. 65.3.4 and 65.3.5",
+  "says": "Indoor pyrotechnic effects are prohibited in nightclubs, discotheques, dance halls, bars and similar places. Fully sprinklered theaters and entertainment venues can have them.",
+  "source_url": "https://www.mass.gov/doc/massachusetts-527-cmr-100-2021-edition-effective-may-12-2023/download"
+ },
+ {
+  "law": "Restaurant candles out by 11 p.m.",
+  "place": "Boston",
+  "status": "Local rule",
+  "topic": "Shows",
+  "year": "Not stated",
+  "cite": "Boston Fire Department candle guidelines, version 11/16",
+  "says": "Permit-free votives are limited to one per table, or one per 4 place settings at a banquet or head table, and must be out by 11 p.m. in restaurants. Bars and nightclubs cannot get a candle permit.",
+  "source_url": "https://www.boston.gov/sites/default/files/document-file-11-2016/copy_of_candle_instructions_and_permit_application_version_11-16_0.pdf"
+ },
+ {
+  "law": "Trained crowd managers",
+  "place": "Massachusetts",
+  "status": "On the books",
+  "topic": "Shows",
+  "year": "2011",
+  "cite": "527 CMR 1.00, s. 20.1.5.6",
+  "says": "Clubs, bars and dance halls with a legal limit of 100 or more need one trained manager for every 250 people of capacity or part of 250. In effect since June 1, 2011.",
+  "source_url": "https://www.mass.gov/doc/mandatory-crowd-managers-daily-fire-and-building-safety-advisory/download"
+ },
+ {
+  "law": "Sprinklers in nightclubs",
+  "place": "Massachusetts",
+  "status": "On the books",
+  "topic": "Shows",
+  "year": "2004",
+  "cite": "Acts of 2004, c. 304; G.L. c. 148, s. 26G 1/2",
+  "says": "Existing nightclubs, dance halls and bars with a capacity of 100 or more must have automatic sprinklers.",
+  "source_url": "https://malegislature.gov/Laws/SessionLaws/Acts/2004/Chapter304"
+ },
+ {
+  "law": "No fireworks, not even sparklers",
+  "place": "Massachusetts",
+  "status": "On the books",
+  "topic": "Shows",
+  "year": "Not stated",
+  "cite": "G.L. c. 148, s. 39",
+  "says": "Sparklers count as fireworks. Possession or use carries a $10 to $100 fine and seizure; selling carries up to $1,000, a year in prison, or both.",
+  "source_url": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXX/Chapter148/Section39"
+ },
+ {
+  "law": "Laser registration",
+  "place": "Massachusetts",
+  "status": "On the books",
+  "topic": "Shows",
+  "year": "Not stated",
+  "cite": "105 CMR 121.000",
+  "says": "A facility with a Class 3B or Class 4 laser must register with the state before operating it. Light reaching an audience cannot exceed Class 1 levels.",
+  "source_url": "https://www.mass.gov/doc/105-cmr-121-to-control-the-radiation-hazards-of-lasers-laser-systems-and-optical-fiber-communication-systems-utilizing-laser-diode-or-light-emitting-diode-sources/download"
+ },
+ {
+  "law": "Raffle permits",
+  "place": "Massachusetts",
+  "status": "On the books",
+  "topic": "Odd",
+  "year": "Not stated",
+  "cite": "G.L. c. 271, s. 7A",
+  "says": "Only qualifying nonprofits at least two years old can hold a raffle, with a permit from the city or town clerk. The state lottery commission gets 5 percent of the gross.",
+  "source_url": "https://malegislature.gov/Laws/GeneralLaws/PartIV/TitleI/Chapter271/Section7A"
+ },
+ {
+  "law": "Pinball license",
+  "place": "Massachusetts",
+  "status": "On the books",
+  "topic": "Odd",
+  "year": "Not stated",
+  "cite": "G.L. c. 140, s. 177A",
+  "says": "Coin-operated games need a local license. The section sets no minimum age for players.",
+  "source_url": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXX/Chapter140/Section177A"
+ },
+ {
+  "law": "Video arcade ban",
+  "place": "Marshfield",
+  "status": "Repealed",
+  "topic": "Odd",
+  "year": "1982",
+  "cite": "General By-Law No. 48; 389 Mass. 436",
+  "says": "The town barred mechanical and electronic amusement devices in 1982 and the state high court upheld it in 1983. Voters lifted the ban in 2014, 203 to 175.",
+  "source_url": "https://www.foxnews.com/tech/after-32-years-town-lifts-arcade-game-ban"
+ },
+ {
+  "law": "License to play music in the street",
+  "place": "Boston",
+  "status": "Changed",
+  "topic": "Shows",
+  "year": "1887",
+  "cite": "Board of police rules, September 27, 1887; Commonwealth v. Plaisted, 148 Mass. 375",
+  "says": "Boston's 1887 rules required a license to sing or play in the street, and the state high court upheld them in 1889. The city now neither requires nor issues permits for street performers.",
+  "source_url": "https://law.justia.com/cases/massachusetts/supreme-court/volumes/148/148mass375.html"
+ },
+ {
+  "law": "No amplifiers or horns in the subway",
+  "place": "MBTA",
+  "status": "Changed",
+  "topic": "Shows",
+  "year": "2003",
+  "cite": "MBTA Subway Performers Program",
+  "says": "A planned 2003 ban on amplifiers, electric keyboards and horns was traded for limits on volume and instruments. Performers today need a $25 permit and a badge.",
+  "source_url": "https://mbtarealty.com/?p=78"
+ },
+ {
+  "law": "Hawker and peddler license",
+  "place": "Massachusetts",
+  "status": "On the books",
+  "topic": "Odd",
+  "year": "Not stated",
+  "cite": "G.L. c. 101, s. 17",
+  "says": "Selling goods on the go takes a one-year state license. Newspapers, religious publications, ice, flowering plants and wild berries are exempt.",
+  "source_url": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXV/Chapter101/Section17"
+ },
+ {
+  "law": "Christmas tree burning season",
+  "place": "Massachusetts",
+  "status": "On the books",
+  "topic": "Odd",
+  "year": "Not stated",
+  "cite": "527 CMR 1.00, s. 10.10.4.1.3",
+  "says": "Christmas trees may be burned from December 26 through January 7 under fire department supervision.",
+  "source_url": "https://www.mass.gov/doc/massachusetts-527-cmr-100-2021-edition-effective-may-12-2023/download"
+ },
+ {
+  "law": "Balloon release ban",
+  "place": "Massachusetts",
+  "status": "Not found",
+  "topic": "Shows",
+  "year": "Not stated",
+  "cite": "Checked: Bill H.996 and its history, 194th General Court (2025-2026)",
+  "says": "No statewide ban turned up. A House bill would create one, with civil penalties from $100; its last listed action sent it to House Ways and Means in August 2025.",
+  "source_url": "https://malegislature.gov/Bills/194/H996/House/Bill/Text"
+ },
+ {
+  "law": "Film permit",
+  "place": "Boston",
+  "status": "Local rule",
+  "topic": "Shows",
+  "year": "Not stated",
+  "cite": "Mayor's Office of Tourism, Sports and Entertainment",
+  "says": "Filming in the city takes an application at least 10 days ahead, at least $1 million in insurance and a security bond of at least $5,000.",
+  "source_url": "https://boston.gov/departments/tourism-sports-and-entertainment/how-apply-film-boston"
+ },
+ {
+  "law": "One-dollar jaywalking fine",
+  "place": "Massachusetts",
+  "status": "On the books",
+  "topic": "Street",
+  "year": "Not stated",
+  "cite": "G.L. c. 90, s. 18A",
+  "says": "$1 for each of the first three offenses in a calendar year, $2 from the fourth on.",
+  "source_url": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXIV/Chapter90/Section18A"
+ },
+ {
+  "law": "Space savers for 48 hours",
+  "place": "Boston",
+  "status": "Local rule",
+  "topic": "Street",
+  "year": "2005",
+  "cite": "City of Boston snow rules",
+  "says": "A space saver is allowed only until 48 hours after a declared snow emergency ends, and never in the South End or Bay Village.",
+  "source_url": "https://boston.gov/winter"
+ },
+ {
+  "law": "Shovel within three hours",
+  "place": "Boston",
+  "status": "Local rule",
+  "topic": "Street",
+  "year": "Not stated",
+  "cite": "City of Boston snow rules",
+  "says": "Owners must clear a 42-inch path within three hours of the snow stopping, or three hours after sunrise if it falls overnight.",
+  "source_url": "https://boston.gov/winter"
+ },
+ {
+  "law": "Cars only on Storrow Drive",
+  "place": "Massachusetts",
+  "status": "On the books",
+  "topic": "Street",
+  "year": "Not stated",
+  "cite": "302 CMR 11.03(2) and (17)",
+  "says": "Roads posted for pleasure vehicles are closed to other vehicles without a permit, apart from listed exceptions. Height limits on the river roads go as low as 9 feet.",
+  "source_url": "https://www.mass.gov/doc/302-cmr-11-parkways-traffic-and-pedestrian-rules/download"
+ },
+ {
+  "law": "Right turn on red",
+  "place": "Massachusetts",
+  "status": "Changed",
+  "topic": "Street",
+  "year": "1980",
+  "cite": "G.L. c. 89, s. 8",
+  "says": "Massachusetts was the last state to allow it, on January 1, 1980. It is legal after a full stop unless a sign forbids it.",
+  "source_url": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXIV/Chapter89/Section8"
+ },
+ {
+  "law": "Yield to cars in the rotary",
+  "place": "Massachusetts",
+  "status": "On the books",
+  "topic": "Street",
+  "year": "Not stated",
+  "cite": "G.L. c. 89, s. 8",
+  "says": "A driver entering a rotary must yield to any vehicle already in it.",
+  "source_url": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXIV/Chapter89/Section8"
+ },
+ {
+  "law": "Wipers on, headlights on",
+  "place": "Massachusetts",
+  "status": "On the books",
+  "topic": "Street",
+  "year": "2015",
+  "cite": "Acts of 2014, c. 481; G.L. c. 85, s. 15",
+  "says": "Headlights and taillights must be on whenever the wipers are needed. Approved January 7, 2015.",
+  "source_url": "https://malegislature.gov/Laws/SessionLaws/Acts/2014/Chapter481"
+ },
+ {
+  "law": "Hayride lights",
+  "place": "Massachusetts",
+  "status": "On the books",
+  "topic": "Street",
+  "year": "2015",
+  "cite": "Acts of 2014, c. 481; G.L. c. 85, s. 15",
+  "says": "Hayrides show two flashing amber lights in front and two flashing red lights behind.",
+  "source_url": "https://malegislature.gov/Laws/SessionLaws/Acts/2014/Chapter481"
+ },
+ {
+  "law": "No handheld phones at the wheel",
+  "place": "Massachusetts",
+  "status": "On the books",
+  "topic": "Street",
+  "year": "2020 (in effect)",
+  "cite": "G.L. c. 90, s. 13B",
+  "says": "Drivers cannot hold a phone. Fines run $100, $250 and $500. The hands-free rule took effect February 23, 2020.",
+  "source_url": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXIV/Chapter90/Section13B"
+ },
+ {
+  "law": "No sirens or whistles on bicycles",
+  "place": "Massachusetts",
+  "status": "On the books",
+  "topic": "Street",
+  "year": "Not stated",
+  "cite": "G.L. c. 85, s. 11B",
+  "says": "Sirens and whistles are banned on bikes and one hand must stay on the handlebars. Most violations cost up to $20.",
+  "source_url": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXIV/Chapter85/Section11B"
+ },
+ {
+  "law": "No motorized scooters after dark",
+  "place": "Massachusetts",
+  "status": "On the books",
+  "topic": "Street",
+  "year": "2004",
+  "cite": "G.L. c. 90, s. 1E; Acts of 2004, c. 396",
+  "says": "Motorized scooters cannot be ridden after sunset or before sunrise, and the rider needs a helmet and a license or learner's permit. A first offense costs up to $25.",
+  "source_url": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXIV/Chapter90/Section1E"
+ },
+ {
+  "law": "No party bikes",
+  "place": "Boston",
+  "status": "Local rule",
+  "topic": "Street",
+  "year": "2007",
+  "cite": "Boston Code, s. 16-12.40; Ord. 2007, c. 6",
+  "says": "For-hire group pedal bikes are prohibited on public property unless city rules permit them. Fines are $500, then $1,000.",
+  "source_url": "https://codelibrary.amlegal.com/codes/boston/latest/boston_ma/0-0-0-11365"
+ },
+ {
+  "law": "No spitting on the sidewalk",
+  "place": "Massachusetts",
+  "status": "On the books",
+  "topic": "Street",
+  "year": "Not stated",
+  "cite": "G.L. c. 270, s. 14",
+  "says": "Spitting on a public sidewalk or in listed public places carries a fine of up to $20. Smoking cars on trains are exempt.",
+  "source_url": "https://malegislature.gov/Laws/GeneralLaws/PartIV/TitleI/Chapter270/Section14"
+ },
+ {
+  "law": "No dancing to the national anthem",
+  "place": "Massachusetts",
+  "status": "On the books",
+  "topic": "Odd",
+  "year": "1917",
+  "cite": "G.L. c. 264, s. 9",
+  "says": "The anthem cannot be played in public as dance music, an exit march or part of a medley. The fine is up to $100.",
+  "source_url": "https://malegislature.gov/Laws/GeneralLaws/PartIV/TitleI/Chapter264/Section9"
+ },
+ {
+  "law": "Taxis must carry hay",
+  "place": "Boston",
+  "status": "Not found",
+  "topic": "Animals",
+  "year": "Not stated",
+  "cite": "Checked: Boston Code s. 16-15.5, city traffic rules, police Hackney Carriage Unit page",
+  "says": "Not in the vehicles-for-hire ordinance, the city's traffic rules or the police taxi unit's page.",
+  "source_url": "https://codelibrary.amlegal.com/codes/boston/latest/boston_ma/0-0-0-11438"
+ }
+]

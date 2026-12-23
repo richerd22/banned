@@ -1,0 +1,110 @@
+[
+ {
+  "term": "Place of assembly",
+  "definition": "A room or venue where people gather. In Boston a space for 50 or more needs a yearly Fire Department permit.",
+  "section": "permits",
+  "source_url": "https://www.boston.gov/permitting/permits/place-assembly-permit"
+ },
+ {
+  "term": "Crowd manager",
+  "definition": "A trained person, 21 or older, who must be on site at larger bars and clubs to keep exits clear and numbers legal.",
+  "section": "permits",
+  "source_url": "https://www.mass.gov/info-details/crowd-manager-requirements-faq"
+ },
+ {
+  "term": "Certificate of inspection",
+  "definition": "The document that sets a building's legal occupant limit. Crowd manager numbers are counted from it.",
+  "section": "permits",
+  "source_url": "https://www.mass.gov/doc/mandatory-crowd-managers-daily-fire-and-building-safety-advisory/download"
+ },
+ {
+  "term": "Non-live entertainment",
+  "definition": "Boston's license category for recorded sound, jukeboxes, televisions and games such as darts.",
+  "section": "permits",
+  "source_url": "https://www.boston.gov/permitting/permits/annual-entertainment-license"
+ },
+ {
+  "term": "Section 183A",
+  "definition": "The part of General Laws chapter 140 that requires a license for concerts, dances and shows in licensed bars, restaurants and hotels.",
+  "section": "permits",
+  "source_url": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXX/Chapter140/Section183A"
+ },
+ {
+  "term": "Flame effect",
+  "definition": "Fire used as a show effect in front of an audience. The state code bars it indoors in nightclubs and bars.",
+  "section": "permits",
+  "source_url": "https://www.mass.gov/doc/massachusetts-527-cmr-100-2021-edition-effective-may-12-2023/download"
+ },
+ {
+  "term": "Certificate of competency",
+  "definition": "The state credential a person needs to run pyrotechnic effects.",
+  "section": "permits",
+  "source_url": "https://www.mass.gov/doc/motion-picture-tv-production-fire-safety-requirements/download"
+ },
+ {
+  "term": "Class 3B and Class 4 lasers",
+  "definition": "The laser classes whose facilities must register with Massachusetts before operating.",
+  "section": "permits",
+  "source_url": "https://www.mass.gov/doc/105-cmr-121-to-control-the-radiation-hazards-of-lasers-laser-systems-and-optical-fiber-communication-systems-utilizing-laser-diode-or-light-emitting-diode-sources/download"
+ },
+ {
+  "term": "Votive",
+  "definition": "A small candle in a holder. Boston restaurants can use them without a candle permit if they follow Fire Department limits.",
+  "section": "permits",
+  "source_url": "https://www.boston.gov/sites/default/files/document-file-11-2016/copy_of_candle_instructions_and_permit_application_version_11-16_0.pdf"
+ },
+ {
+  "term": "Hawker or peddler",
+  "definition": "A person who sells goods on the move or at outdoor events, under a one-year state license.",
+  "section": "permits",
+  "source_url": "https://www.mass.gov/news/hawkers-and-peddlers"
+ },
+ {
+  "term": "Automatic amusement device",
+  "definition": "The legal name for a coin- or token-operated game such as pinball.",
+  "section": "permits",
+  "source_url": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXX/Chapter140/Section177A"
+ },
+ {
+  "term": "Space saver",
+  "definition": "An object left in a shoveled parking spot to hold it. Boston allows them for 48 hours after a snow emergency ends.",
+  "section": "street",
+  "source_url": "https://boston.gov/winter"
+ },
+ {
+  "term": "Storrowing",
+  "definition": "Getting a too-tall truck stuck under a bridge on Storrow Drive or a nearby river road.",
+  "section": "street",
+  "source_url": "https://www.mass.gov/news/dcr-launches-annual-storrowing-public-awareness-campaign-ahead-of-move-in-day-in-greater-boston"
+ },
+ {
+  "term": "Pleasure vehicle",
+  "definition": "A vehicle used for personal, recreation or commuting purposes, within a weight limit, under state parkway rules. Some roads are open only to these.",
+  "section": "street",
+  "source_url": "https://www.mass.gov/doc/302-cmr-11-parkways-traffic-and-pedestrian-rules/download"
+ },
+ {
+  "term": "Private way",
+  "definition": "A street the city does not maintain. Owners handle upkeep, snow and parking rules.",
+  "section": "street",
+  "source_url": "https://www.boston.gov/departments/public-works/public-vs-private-ways"
+ },
+ {
+  "term": "Hackney carriage",
+  "definition": "The old name for a taxi, still used by the Boston police unit that licenses them.",
+  "section": "street",
+  "source_url": "https://police.boston.gov/hackney-carriage-unit-2/"
+ },
+ {
+  "term": "Private tidelands",
+  "definition": "The strip between high and low tide, presumed to belong to the upland owner but open to the public for fishing, fowling and navigation.",
+  "section": "street",
+  "source_url": "https://mass.gov/eea/agencies/czm/program-areas/public-access-and-coast-guide/public-rights/"
+ },
+ {
+  "term": "Rotary",
+  "definition": "The local word for a traffic circle. Entering drivers yield to vehicles already in it.",
+  "section": "street",
+  "source_url": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXIV/Chapter89/Section8"
+ }
+]

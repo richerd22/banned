@@ -1,0 +1,98 @@
+[
+ {
+  "term": "General Laws",
+  "definition": "Massachusetts statutes sorted by subject into chapters and sections, as in c. 272, s. 36.",
+  "section": "basics",
+  "source_url": "https://www.mass.gov/news/massachusetts-legal-literature-in-a-nutshell-primary-source-law"
+ },
+ {
+  "term": "Session law",
+  "definition": "A single act as passed, given a chapter number in the order it was adopted that year.",
+  "section": "basics",
+  "source_url": "https://www.mass.gov/news/massachusetts-legal-literature-in-a-nutshell-primary-source-law"
+ },
+ {
+  "term": "CMR",
+  "definition": "Code of Massachusetts Regulations: rules written by state agencies, which carry the force of law.",
+  "section": "basics",
+  "source_url": "https://www.mass.gov/info-details/learn-about-the-code-of-massachusetts-regulations"
+ },
+ {
+  "term": "Ordinance",
+  "definition": "A law made by a city. State law gives the word the same meaning as by-law when a city is involved.",
+  "section": "basics",
+  "source_url": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleI/Chapter4/Section7"
+ },
+ {
+  "term": "Bylaw",
+  "definition": "A law made by a town at town meeting. The Attorney General reviews it before it takes effect.",
+  "section": "basics",
+  "source_url": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleVII/Chapter40/Section32"
+ },
+ {
+  "term": "Home rule",
+  "definition": "The 1966 constitutional change letting cities and towns make their own rules, within limits set by state law.",
+  "section": "basics",
+  "source_url": "https://www.mass.gov/info-details/what-is-home-rule"
+ },
+ {
+  "term": "Special act",
+  "definition": "A state law for one city or town, needed for things local government can't do alone, such as extra liquor licenses.",
+  "section": "basics",
+  "source_url": "https://www.mass.gov/info-details/what-is-home-rule"
+ },
+ {
+  "term": "Banned in Boston",
+  "definition": "A 1920s catchphrase for books pulled from sale in Boston, which often helped them sell elsewhere.",
+  "section": "basics",
+  "source_url": "https://library.bu.edu/banned/boston"
+ },
+ {
+  "term": "Blasphemy",
+  "definition": "Reviling God or scripture. Still a crime in print under c. 272, s. 36, with up to a year in jail or a $300 fine.",
+  "section": "basics",
+  "source_url": "https://malegislature.gov/Laws/GeneralLaws/PartIV/TitleI/Chapter272/Section36"
+ },
+ {
+  "term": "General Court",
+  "definition": "The legislature of colonial Massachusetts, and still the formal name of the state's legislature.",
+  "section": "puritans",
+  "source_url": "https://malegislature.gov/Laws/SessionLaws/Acts/2005/Chapter25"
+ },
+ {
+  "term": "Body of Liberties",
+  "definition": "The colony's 1641 list of rights, limits and capital crimes.",
+  "section": "puritans",
+  "source_url": "https://history.hanover.edu/texts/masslib.html"
+ },
+ {
+  "term": "Sumptuary law",
+  "definition": "A law limiting what people may wear or spend by rank or wealth, such as the 1651 lace rule.",
+  "section": "puritans",
+  "source_url": "https://www.constitution.org/primarysources/sumptuary.html"
+ },
+ {
+  "term": "Tithingman",
+  "definition": "A neighborhood officer in charge of about 10 families' conduct, drinking and churchgoing.",
+  "section": "puritans",
+  "source_url": "https://reformedreader.org/puritans/sabbath.puritan.newengland/sabbath.puritan.newengland.chapter6.htm"
+ },
+ {
+  "term": "Wassailing",
+  "definition": "Going to wealthy houses at Christmas expecting gifts. A main reason the Puritans disliked the holiday.",
+  "section": "puritans",
+  "source_url": "https://www.wbur.org/news/2022/12/24/mass-holiday-feasts-puritans-christmas-celebration-ban"
+ },
+ {
+  "term": "Attainder",
+  "definition": "The loss of legal rights that came with a capital conviction. Reversing it cleared the person's name in law.",
+  "section": "puritans",
+  "source_url": "https://salem.lib.virginia.edu/n173.html"
+ },
+ {
+  "term": "Ducking stool",
+  "definition": "A seat used to dip an offender in water. The 1672 order on scolds allowed it.",
+  "section": "puritans",
+  "source_url": "https://gutenberg.org/cache/epub/16419/pg16419-images.html"
+ }
+]

@@ -1,0 +1,202 @@
+[
+ {
+  "law": "Gorillas in the back seat",
+  "place": "Massachusetts",
+  "status": "Never a law",
+  "topic": "Animals",
+  "year": "Not stated",
+  "cite": "None",
+  "says": "People claim gorillas can't ride in a car's back seat. A state law library looked in 2014, found no such law and called it an urban myth.",
+  "source_url": "https://www.mass.gov/news/no-gorillas-allowed-in-the-back-seats-of-cars"
+ },
+ {
+  "law": "Snoring with the windows open",
+  "place": "Massachusetts",
+  "status": "Not found",
+  "topic": "Odd",
+  "year": "Not stated",
+  "cite": "None",
+  "says": "People claim you can't snore unless the bedroom windows are shut and locked. Checked the section headings of c. 270 and c. 272 on malegislature.gov: none covers snoring.",
+  "source_url": "https://malegislature.gov/Laws/GeneralLaws/PartIV/TitleI/Chapter270"
+ },
+ {
+  "law": "Goatee license",
+  "place": "Massachusetts",
+  "status": "Not found",
+  "topic": "Odd",
+  "year": "Not stated",
+  "cite": "None",
+  "says": "People claim a goatee needs a paid license. Checked the section headings of c. 112, the licensing chapter, on malegislature.gov: barber sections, nothing on beards.",
+  "source_url": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXVI/Chapter112"
+ },
+ {
+  "law": "Three sandwiches at a wake",
+  "place": "Massachusetts",
+  "status": "Not found",
+  "topic": "Food",
+  "year": "Not stated",
+  "cite": "None",
+  "says": "People claim mourners must stop at three sandwiches. A food writer's 2023 search of the Legislature's site for the word found nothing on funerals.",
+  "source_url": "https://www.thedailymeal.com/1201395/the-strange-massachusetts-law-that-limits-sandwiches-at-funerals"
+ },
+ {
+  "law": "No bathing without a doctor's orders",
+  "place": "Boston",
+  "status": "Never a law",
+  "topic": "Home",
+  "year": "Not stated",
+  "cite": "None",
+  "says": "The 1845 ban was invented by H.L. Mencken in a 1917 hoax article.",
+  "source_url": "https://hoaxes.org/archive/permalink/the_history_of_the_bathtub"
+ },
+ {
+  "law": "Sunday duels with the governor watching",
+  "place": "Massachusetts",
+  "status": "Never a law",
+  "topic": "Odd",
+  "year": "Not stated",
+  "cite": "c. 265, ss. 1, 3-5",
+  "says": "People claim it's allowed. A duel that kills is murder, and the remaining dueling sections deal with duels out of state.",
+  "source_url": "https://www.mass.gov/news/the-legacy-of-alexander-hamiltons-death-by-duel"
+ },
+ {
+  "law": "Only flashing red lights count",
+  "place": "Massachusetts",
+  "status": "Never a law",
+  "topic": "Street",
+  "year": "Not stated",
+  "cite": "c. 89, s. 9",
+  "says": "A misreading of a section that covers stop signs and flashing reds and doesn't address steady lights.",
+  "source_url": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXIV/Chapter89/Section9"
+ },
+ {
+  "law": "Animals in bakeries",
+  "place": "Massachusetts",
+  "status": "On the books",
+  "topic": "Food",
+  "year": "Not stated",
+  "cite": "c. 94, s. 9I",
+  "says": "No animals or fowls may be kept in or let into a place where baked goods are made, stored or sold.",
+  "source_url": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXV/Chapter94/Section9I"
+ },
+ {
+  "law": "Lounging on bakery tables",
+  "place": "Massachusetts",
+  "status": "On the books",
+  "topic": "Food",
+  "year": "Not stated",
+  "cite": "c. 94, s. 9I",
+  "says": "Nobody may sit, lie or lounge on tables, shelves or other bakery equipment.",
+  "source_url": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXV/Chapter94/Section9I"
+ },
+ {
+  "law": "Water pistols and plastic string",
+  "place": "Marlborough",
+  "status": "Local rule",
+  "topic": "Odd",
+  "year": "1988 (string)",
+  "cite": "Marlborough Code, s. 619-1",
+  "says": "Bars selling or using water pistols, slingshots, bean blowers and devices that shoot plastic string.",
+  "source_url": "https://ecode360.com/9216739"
+ },
+ {
+  "law": "Altering a milk can's markings",
+  "place": "Massachusetts",
+  "status": "On the books",
+  "topic": "Food",
+  "year": "Not stated",
+  "cite": "c. 266, s. 128",
+  "says": "Erasing or changing a dealer's mark on a milk can without consent is a fine of up to $10.",
+  "source_url": "https://malegislature.gov/Laws/GeneralLaws/PartIV/TitleI/Chapter266/Section128"
+ },
+ {
+  "law": "Alcohol for hospital patients",
+  "place": "Massachusetts",
+  "status": "On the books",
+  "topic": "Drink",
+  "year": "Not stated",
+  "cite": "c. 270, s. 5",
+  "says": "Covers patients who are intoxicated or suffering its effects, unless a physician directs it. Up to $50 or two months.",
+  "source_url": "https://malegislature.gov/Laws/GeneralLaws/PartIV/TitleI/Chapter270/Section5"
+ },
+ {
+  "law": "Dogs in ambulances",
+  "place": "Massachusetts",
+  "status": "Changed",
+  "topic": "Animals",
+  "year": "2022",
+  "cite": "c. 111C, s. 9A; St. 2022, c. 23",
+  "says": "Ambulance crews must treat and transport police dogs injured on duty, unless a person needs the care.",
+  "source_url": "https://www.mass.gov/info-details/mass-general-laws-c111c-ss-9a"
+ },
+ {
+  "law": "Animals in the back of a vehicle",
+  "place": "Massachusetts",
+  "status": "On the books",
+  "topic": "Animals",
+  "year": "Not stated",
+  "cite": "c. 90, s. 22H",
+  "says": "Regulates carrying animals in the back of a motor vehicle on a public way. Fine of at least $50.",
+  "source_url": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXIV/Chapter90/Section22H"
+ },
+ {
+  "law": "Teachers must lead the Pledge",
+  "place": "Massachusetts",
+  "status": "On the books",
+  "topic": "Odd",
+  "year": "Not stated",
+  "cite": "c. 71, s. 69",
+  "says": "Fine of up to $5 for each two weeks skipped. The state's highest court called the duty of doubtful constitutional legitimacy in 2014.",
+  "source_url": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXII/Chapter71/section69"
+ },
+ {
+  "law": "Keeping Christmas",
+  "place": "Massachusetts",
+  "status": "Repealed",
+  "topic": "Colonial",
+  "year": "1659",
+  "cite": "Records of the Massachusetts Bay, vol. 4, part 1, p. 366",
+  "says": "Five shillings for observing Christmas. Repealed in 1681.",
+  "source_url": "https://legalgenealogist.com/?p=11237"
+ },
+ {
+  "law": "Christmas as a legal holiday",
+  "place": "Massachusetts",
+  "status": "On the books",
+  "topic": "Sunday",
+  "year": "1856",
+  "cite": "St. 1856, c. 113; now c. 4, s. 7",
+  "says": "December 25 is a legal holiday, moved to Monday when it falls on a Sunday.",
+  "source_url": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleI/Chapter4/Section7"
+ },
+ {
+  "law": "Native people barred from Boston",
+  "place": "Boston",
+  "status": "Repealed",
+  "topic": "Colonial",
+  "year": "1675",
+  "cite": "Act of October 1675; repealed by St. 2005, c. 25",
+  "says": "Barred Native people from entering the town. Dead since at least 1780 and formally repealed May 20, 2005.",
+  "source_url": "https://malegislature.gov/Laws/SessionLaws/Acts/2005/Chapter25"
+ },
+ {
+  "law": "Kissing your wife on Sunday",
+  "place": "Boston",
+  "status": "Not found",
+  "topic": "Sunday",
+  "year": "Not stated",
+  "cite": "None",
+  "says": "The Captain Kemble story of 1656. Checked the New England Historical Society and Yankee Magazine tellings: neither cites a court or town record.",
+  "source_url": "https://newenglandhistoricalsociety.com/thomas-kemble-kissing-puritan/"
+ },
+ {
+  "law": "Cruelty to working animals",
+  "place": "Massachusetts",
+  "status": "Changed",
+  "topic": "Animals",
+  "year": "1641",
+  "cite": "Body of Liberties, liberty 92; now c. 272, s. 77",
+  "says": "The 1641 rule barred cruelty to animals kept for human use. Animal cruelty is now covered by c. 272, s. 77.",
+  "source_url": "https://history.hanover.edu/texts/masslib.html"
+ }
+]

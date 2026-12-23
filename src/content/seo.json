@@ -1,0 +1,79 @@
+{
+ "title": "Banned in Boston: weird Massachusetts laws, checked - the brothel law, happy hour, blue laws and what's real",
+ "description": "An independent, cited guide to the strange laws of Boston and Massachusetts, each looked up in the actual text: the brothel myth, the happy hour ban, shots, blue laws, jaywalking, fog machine permits, dyed chicks, banned books and Puritan Christmas.",
+ "paths": [
+  {
+   "who": "Has told the brothel one",
+   "title": "The myths",
+   "blurb": "How to check a law, and the ones that aren't.",
+   "slugs": [
+    "basics",
+    "house",
+    "animals"
+   ]
+  },
+  {
+   "who": "Works nights",
+   "title": "The rules",
+   "blurb": "Drinks, permits, candles, lasers and last call.",
+   "slugs": [
+    "bar",
+    "permits",
+    "sunday"
+   ]
+  },
+  {
+   "who": "Just moved here",
+   "title": "The street",
+   "blurb": "Space savers, Storrow Drive and four undergrads to a home.",
+   "slugs": [
+    "street",
+    "house"
+   ]
+  },
+  {
+   "who": "Likes it old",
+   "title": "The archive",
+   "blurb": "Five-shilling Christmas, banned books and what's still in print.",
+   "slugs": [
+    "puritans",
+    "censor",
+    "now"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Is there a law in Massachusetts that says a group of women living together is a brothel?",
+   "a": "No. The brothel statute has no head count, and the state's Trial Court Law Libraries wrote in 2006 that as far as they could determine no such law exists."
+  },
+  {
+   "q": "Is it illegal to order a shot in Boston?",
+   "a": "No published rule says so. State drink rules and Boston's licensing rules never mention shots. They do limit one person to two drinks at a time."
+  },
+  {
+   "q": "Is happy hour illegal in Massachusetts?",
+   "a": "Yes, as of December 17, 2026. A 1984 state regulation bans free drinks, daily drink discounts and all-you-can-drink prices. Bills to change it have not become law."
+  },
+  {
+   "q": "Is it illegal to have a gorilla in the back seat in Massachusetts?",
+   "a": "No. A state law librarian looked in 2014, found nothing and called it an apparent urban myth."
+  },
+  {
+   "q": "Is jaywalking really a $1 fine?",
+   "a": "Yes. State law sets $1 for each of the first three offenses in a year and $2 after that."
+  },
+  {
+   "q": "Do you need a permit for a fog machine in Boston?",
+   "a": "Boston requires a Fire Department permit for special effects, but its application and fire code don't say whether a club's fog machine counts. The local fire department decides."
+  },
+  {
+   "q": "Was Christmas illegal in Massachusetts?",
+   "a": "Yes, from 1659 to 1681. The fine was five shillings."
+  },
+  {
+   "q": "What does banned in Boston mean?",
+   "a": "It described books, plays and films stopped in Boston by the Watch and Ward Society, police, prosecutors or the mayor. By the 1920s publishers used it as advertising."
+  }
+ ]
+}

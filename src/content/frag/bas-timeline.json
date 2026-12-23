@@ -1,0 +1,86 @@
+[
+ {
+  "date": "1641",
+  "label": "Body of Liberties",
+  "detail": "The colony lists rights, limits on punishment, an animal cruelty rule and 12 capital crimes.",
+  "source_url": "https://history.hanover.edu/texts/masslib.html",
+  "era": "1620-1799"
+ },
+ {
+  "date": "1647",
+  "label": "Town schools required",
+  "detail": "Towns of 50 households must provide a teacher, and towns of 100 a grammar school.",
+  "source_url": "https://www.mass.gov/doc/old-deluder-satan-law/download",
+  "era": "1620-1799"
+ },
+ {
+  "date": "1651",
+  "label": "Lace law",
+  "detail": "People with estates under £200 are fined 10 shillings for lace, silk hoods and gold or silver buttons.",
+  "source_url": "https://www.constitution.org/primarysources/sumptuary.html",
+  "era": "1620-1799"
+ },
+ {
+  "date": "1659-05",
+  "label": "Christmas fined",
+  "detail": "The General Court sets a five-shilling fine for keeping Christmas.",
+  "source_url": "https://www.massmoments.org/moment-details/christmas-celebration-outlawed.html",
+  "era": "1620-1799"
+ },
+ {
+  "date": "1660-06-01",
+  "label": "Mary Dyer executed",
+  "detail": "Dyer is one of four Quakers executed between 1659 and 1661.",
+  "source_url": "https://digitalarchives.sec.state.ma.us/quakers/",
+  "era": "1620-1799"
+ },
+ {
+  "date": "1675-10-13",
+  "label": "Native people barred from Boston",
+  "detail": "The General Court's session passes the act during the war with Metacom.",
+  "source_url": "https://malegislature.gov/Laws/SessionLaws/Acts/2005/Chapter25",
+  "era": "1620-1799"
+ },
+ {
+  "date": "1681",
+  "label": "Christmas fine repealed",
+  "detail": "The colony drops the law under pressure from England.",
+  "source_url": "https://www.massmoments.org/moment-details/christmas-celebration-outlawed.html",
+  "era": "1620-1799"
+ },
+ {
+  "date": "1692-12",
+  "label": "New witchcraft act",
+  "detail": "The act keeps death for the worst cases and repeat offenders.",
+  "source_url": "https://salem.lib.virginia.edu/n168.html",
+  "era": "1620-1799"
+ },
+ {
+  "date": "1856",
+  "label": "Christmas becomes a holiday",
+  "detail": "Chapter 113 of the Acts of 1856 makes December 25 a legal holiday.",
+  "source_url": "https://mastatelibrary.blogspot.com/2016/12/a-puritan-christmas.html",
+  "era": "1800-1919"
+ },
+ {
+  "date": "1917-12-28",
+  "label": "Mencken's bathtub hoax",
+  "detail": "A joke history claims Boston outlawed bathing without medical advice in 1845.",
+  "source_url": "https://hoaxes.org/archive/permalink/the_history_of_the_bathtub",
+  "era": "1800-1919"
+ },
+ {
+  "date": "2005-05-20",
+  "label": "1675 act repealed",
+  "detail": "Chapter 25 of the Acts of 2005 strikes the act barring Native people from Boston.",
+  "source_url": "https://malegislature.gov/Laws/SessionLaws/Acts/2005/Chapter25",
+  "era": "1980-now"
+ },
+ {
+  "date": "2025-07-24",
+  "label": "Senate votes to clear archaic laws",
+  "detail": "S.2564, which would repeal the blasphemy section, passes 40-0 and goes to the House.",
+  "source_url": "https://malegislature.gov/Bills/194/S2564",
+  "era": "1980-now"
+ }
+]

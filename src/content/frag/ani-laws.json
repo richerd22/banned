@@ -1,0 +1,362 @@
+[
+ {
+  "law": "No dyed chicks",
+  "place": "Massachusetts",
+  "status": "On the books",
+  "topic": "Animals",
+  "year": "1947",
+  "cite": "G.L. c. 272, s. 80D",
+  "says": "Bars selling, displaying or giving away dyed rabbits, chickens, ducklings or other fowl, and giving birds under two months as premiums. Before May 1, ducklings sell only in lots of 24 or more. Fine up to $100.",
+  "source_url": "https://malegislature.gov/Laws/GeneralLaws/PartIV/TitleI/Chapter272/Section80D"
+ },
+ {
+  "law": "No live animals as prizes",
+  "place": "Massachusetts",
+  "status": "On the books",
+  "topic": "Animals",
+  "year": "1977",
+  "cite": "G.L. c. 272, s. 80F",
+  "says": "Bars live animals as prizes in games of skill or chance. An appeals court held in 1981 that goldfish count. Fine up to $100.",
+  "source_url": "https://malegislature.gov/Laws/GeneralLaws/PartIV/TitleI/Chapter272/Section80F"
+ },
+ {
+  "law": "Three bells on a sleigh",
+  "place": "Massachusetts",
+  "status": "On the books",
+  "topic": "Animals",
+  "year": "Not stated",
+  "cite": "G.L. c. 89, s. 3",
+  "says": "A horse pulling a sleigh or sled on a public way needs at least three bells on its harness.",
+  "source_url": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXIV/Chapter89/Section3"
+ },
+ {
+  "law": "Three bells in Boston snow",
+  "place": "Boston",
+  "status": "Local rule",
+  "topic": "Animals",
+  "year": "Not stated",
+  "cite": "Boston Code 16-15.3",
+  "says": "When snow or ice covers the street, an animal pulling a vehicle needs at least three bells on the animal, harness or vehicle.",
+  "source_url": "https://codelibrary.amlegal.com/codes/boston/latest/boston_ma/0-0-0-11438"
+ },
+ {
+  "law": "No scaring pigeons",
+  "place": "Massachusetts",
+  "status": "On the books",
+  "topic": "Animals",
+  "year": "1848",
+  "cite": "G.L. c. 266, s. 132",
+  "says": "Protects people netting pigeons: no killing or frightening birds from netting beds within 100 rods. Up to a month in jail or $20, plus damages.",
+  "source_url": "https://malegislature.gov/Laws/GeneralLaws/PartIV/TitleI/Chapter266/Section132"
+ },
+ {
+  "law": "No horses upstairs",
+  "place": "Massachusetts",
+  "status": "On the books",
+  "topic": "Animals",
+  "year": "1916",
+  "cite": "G.L. c. 272, s. 86",
+  "says": "Outside cities, no horse or mule on the second floor or higher without two exits at opposite ends or sprinklers.",
+  "source_url": "https://malegislature.gov/Laws/GeneralLaws/PartIV/TitleI/Chapter272/Section86"
+ },
+ {
+  "law": "Holding a chicken thief",
+  "place": "Massachusetts",
+  "status": "On the books",
+  "topic": "Animals",
+  "year": "Not stated",
+  "cite": "G.L. c. 266, s. 22",
+  "says": "A poultry owner may detain a would-be bird thief for up to 24 hours, not counting Sundays.",
+  "source_url": "https://malegislature.gov/Laws/GeneralLaws/PartIV/TitleI/Chapter266/Section22"
+ },
+ {
+  "law": "Ferret rules",
+  "place": "Massachusetts",
+  "status": "On the books",
+  "topic": "Animals",
+  "year": "Not stated",
+  "cite": "G.L. c. 131, s. 77",
+  "says": "Pet ferrets are legal if spayed or neutered and vaccinated. No hunting vertebrates with one. Breeder license at least $1,000 a year.",
+  "source_url": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXIX/Chapter131/Section77"
+ },
+ {
+  "law": "Hedgehogs as pets",
+  "place": "Massachusetts",
+  "status": "On the books",
+  "topic": "Animals",
+  "year": "Not stated",
+  "cite": "321 CMR 9.01",
+  "says": "The four-toed African pygmy hedgehog is legal without a permit. Wild mammals not on the state list are not.",
+  "source_url": "https://www.mass.gov/regulations/321-CMR-900-exemption-list"
+ },
+ {
+  "law": "No elephants in traveling shows",
+  "place": "Massachusetts",
+  "status": "On the books",
+  "topic": "Animals",
+  "year": "2024",
+  "cite": "G.L. c. 131, s. 19C; Acts 2024, c. 168",
+  "says": "Bars elephants, big cats, bears, giraffes and non-human primates from traveling acts since January 1, 2025. $500 to $10,000 per animal.",
+  "source_url": "https://malegislature.gov/Laws/SessionLaws/Acts/2024/Chapter168"
+ },
+ {
+  "law": "No coyote hunting contests",
+  "place": "Massachusetts",
+  "status": "On the books",
+  "topic": "Animals",
+  "year": "2019",
+  "cite": "321 CMR 2.16",
+  "says": "Bars prize contests for taking coyotes, foxes, bobcats, raccoons and other furbearers. The state board approved it in December 2019.",
+  "source_url": "https://www.mass.gov/news/regulations-to-prohibit-wanton-waste-and-predator-contests-approved"
+ },
+ {
+  "law": "Dogs on restaurant patios",
+  "place": "Boston",
+  "status": "Local rule",
+  "topic": "Food",
+  "year": "Not stated",
+  "cite": "City variance, Dog on the Patio guidelines",
+  "says": "Restaurants need a variance to allow leashed dogs outdoors. Only service dogs may go inside.",
+  "source_url": "https://www.boston.gov/sites/default/files/file/2023/06/Dog%20on%20the%20Patio%20guidelines%2C%20checklist%20and%20variance%206%205%2023%20final_0.pdf"
+ },
+ {
+  "law": "No cows on the Common",
+  "place": "Boston",
+  "status": "Local rule",
+  "topic": "Animals",
+  "year": "1830",
+  "cite": "City ban of 1830; now Boston Code 16-19.4",
+  "says": "The Common was set aside in 1634 and grazed until Mayor Harrison Gray Otis banned cows in 1830. City code still bars letting an animal feed there.",
+  "source_url": "https://www.boston.gov/sites/default/files/file/2023/05/Historic-Boston-Common-Photos.pdf"
+ },
+ {
+  "law": "No tomatoes in clam chowder",
+  "place": "Massachusetts",
+  "status": "Never a law",
+  "topic": "Food",
+  "year": "Not stated",
+  "cite": "None",
+  "says": "No such act in the published laws or archives. A Maine lawmaker drafted one there in 1939 and it was never debated.",
+  "source_url": "https://uk.news.yahoo.com/fact-check-supposedly-illegal-massachusetts-130000528.html"
+ },
+ {
+  "law": "Servants and lobster limits",
+  "place": "Massachusetts",
+  "status": "Not found",
+  "topic": "Colonial",
+  "year": "Not stated",
+  "cite": "None",
+  "says": "People claim contracts capped how often servants or prisoners ate lobster. A 2021 MIT Sea Grant search found no law, petition or contract in state archives.",
+  "source_url": "https://bpb-us-e1.wpmucdn.com/sites.mit.edu/dist/5/2141/files/2021/06/Lobster_Lore_Print.pdf"
+ },
+ {
+  "law": "Lobster size",
+  "place": "Massachusetts",
+  "status": "On the books",
+  "topic": "Food",
+  "year": "Not stated",
+  "cite": "G.L. c. 130, s. 44",
+  "says": "At least 3 1/4 inches from the rear of the eye socket to the end of the body shell. $100 to $500 per short lobster on a first offense.",
+  "source_url": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXIX/Chapter130/Section44"
+ },
+ {
+  "law": "No dead lobsters",
+  "place": "Massachusetts",
+  "status": "On the books",
+  "topic": "Food",
+  "year": "Not stated",
+  "cite": "G.L. c. 94, s. 77G",
+  "says": "No cooking or selling a lobster that died before cooking, except by licensed processors. $250 to $500, 10 to 60 days, or both.",
+  "source_url": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXV/Chapter94/Section77G"
+ },
+ {
+  "law": "Yellow margarine ban",
+  "place": "Massachusetts",
+  "status": "Changed",
+  "topic": "Food",
+  "year": "1891",
+  "cite": "Acts 1891, c. 58; now G.L. c. 94, s. 49",
+  "says": "Selling margarine colored like butter was banned, and the US Supreme Court upheld it in 1894. The current labeling section has no color rule.",
+  "source_url": "https://www.law.cornell.edu/supremecourt/text/155/461"
+ },
+ {
+  "law": "Tell diners it is margarine",
+  "place": "Massachusetts",
+  "status": "On the books",
+  "topic": "Food",
+  "year": "Not stated",
+  "cite": "G.L. c. 94, s. 58",
+  "says": "Restaurants serving margarine in place of butter must say so by sign or menu, in 24-point type. $10 to $50.",
+  "source_url": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXV/Chapter94/Section58"
+ },
+ {
+  "law": "Scallops by weight",
+  "place": "Massachusetts",
+  "status": "On the books",
+  "topic": "Food",
+  "year": "Not stated",
+  "cite": "G.L. c. 94, s. 88B",
+  "says": "Shucked scallops must be sold by weight, not count. Fine of $10.",
+  "source_url": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXV/Chapter94/Section88B"
+ },
+ {
+  "law": "Standard cranberry barrel",
+  "place": "Massachusetts",
+  "status": "On the books",
+  "topic": "Food",
+  "year": "Not stated",
+  "cite": "G.L. c. 94, s. 115",
+  "says": "Sets the size of a legal cranberry barrel and crate. A crate holds 1,980 cubic inches.",
+  "source_url": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXV/Chapter94/Section115"
+ },
+ {
+  "law": "Bread weights",
+  "place": "Massachusetts",
+  "status": "On the books",
+  "topic": "Food",
+  "year": "Not stated",
+  "cite": "G.L. c. 94, ss. 7-8",
+  "says": "Loaves weigh 1 pound, 1 1/2 pounds or whole pounds, unless labeled with their weight and maker.",
+  "source_url": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXV/Chapter94/Section7"
+ },
+ {
+  "law": "Clams and pickle",
+  "place": "Massachusetts",
+  "status": "On the books",
+  "topic": "Food",
+  "year": "Not stated",
+  "cite": "G.L. c. 94, s. 85",
+  "says": "A barrel of clam bait holds 26 gallons of clams and no more than 3 gallons of pickle.",
+  "source_url": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXV/Chapter94/Section85"
+ },
+ {
+  "law": "Horse meat sign",
+  "place": "Massachusetts",
+  "status": "On the books",
+  "topic": "Food",
+  "year": "Not stated",
+  "cite": "G.L. c. 94, s. 151A",
+  "says": "Stores need a sign in letters at least one inch high and restaurants must tell the diner. $10 to $50.",
+  "source_url": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXV/Chapter94/Section151A"
+ },
+ {
+  "law": "Candy with alcohol",
+  "place": "Massachusetts",
+  "status": "On the books",
+  "topic": "Food",
+  "year": "Not stated",
+  "cite": "G.L. c. 270, s. 8",
+  "says": "No selling candy with liquid or syrup over 1% alcohol. Fine up to $100.",
+  "source_url": "https://malegislature.gov/Laws/GeneralLaws/PartIV/TitleI/Chapter270/Section8"
+ },
+ {
+  "law": "Raw milk at the farm",
+  "place": "Massachusetts",
+  "status": "On the books",
+  "topic": "Food",
+  "year": "Not stated",
+  "cite": "330 CMR 27.00",
+  "says": "Legal with a state certificate and warning label, sold only at the farm that produced it. Towns can add rules.",
+  "source_url": "https://www.umass.edu/agriculture-food-environment/crops-dairy-livestock-equine/fact-sheets/considerations-when-selling-unpasteurized-raw-milk"
+ },
+ {
+  "law": "Room for hens",
+  "place": "Massachusetts",
+  "status": "Changed",
+  "topic": "Food",
+  "year": "2016",
+  "cite": "St. 2016, c. 333; amended by St. 2021, c. 108",
+  "says": "Bars sales of eggs, veal and pork from cruelly confined animals. The 2021 rewrite set 1 or 1.5 square feet per hen by barn type.",
+  "source_url": "https://malegislature.gov/Laws/SessionLaws/Acts/2021/Chapter108"
+ },
+ {
+  "law": "No peanuts in church",
+  "place": "Boston",
+  "status": "Not found",
+  "topic": "Food",
+  "year": "Not stated",
+  "cite": "None",
+  "says": "Not found in the section titles of Chapter 94 (food) or Chapter 272 (public order). A 2015 list gives no citation. Disturbing worship is the real offense.",
+  "source_url": "https://boston.com/news/local-news/2015/06/18/weird-laws-in-massachusetts"
+ },
+ {
+  "law": "Treating the flag contemptuously",
+  "place": "Massachusetts",
+  "status": "On the books",
+  "topic": "Odd",
+  "year": "1899",
+  "cite": "G.L. c. 264, s. 5",
+  "says": "Still printed at $100 or more, up to a year in jail, or both. The US Supreme Court held the phrase void for vagueness in Smith v. Goguen (1974).",
+  "source_url": "https://malegislature.gov/Laws/GeneralLaws/PartIV/TitleI/Chapter264/Section5"
+ },
+ {
+  "law": "Duels",
+  "place": "Massachusetts",
+  "status": "On the books",
+  "topic": "Odd",
+  "year": "Not stated",
+  "cite": "G.L. c. 265, s. 3",
+  "says": "Arranging a duel here, fighting it elsewhere and causing a death in Massachusetts is murder here.",
+  "source_url": "https://malegislature.gov/Laws/GeneralLaws/PartIV/TitleI/Chapter265/Section3"
+ },
+ {
+  "law": "Exhibiting people for hire",
+  "place": "Massachusetts",
+  "status": "On the books",
+  "topic": "Shows",
+  "year": "Not stated",
+  "cite": "G.L. c. 272, s. 33",
+  "says": "Bars putting certain people on show for pay because of how they look, including people with albinism. Fine up to $500.",
+  "source_url": "https://malegislature.gov/Laws/GeneralLaws/PartIV/TitleI/Chapter272/Section33"
+ },
+ {
+  "law": "Selling stink bombs",
+  "place": "Massachusetts",
+  "status": "On the books",
+  "topic": "Odd",
+  "year": "Not stated",
+  "cite": "G.L. c. 269, s. 15",
+  "says": "Selling one or offering one for sale costs $10 to $200.",
+  "source_url": "https://malegislature.gov/Laws/GeneralLaws/PartIV/TitleI/Chapter269/Section15"
+ },
+ {
+  "law": "Fortune teller license",
+  "place": "Massachusetts",
+  "status": "On the books",
+  "topic": "Odd",
+  "year": "1963",
+  "cite": "G.L. c. 140, s. 185I",
+  "says": "Paid fortune telling needs a local license after 12 straight months of living there. A federal judge found that wait likely unconstitutional in 1983 and blocked it for one Provincetown applicant.",
+  "source_url": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXX/Chapter140/Section185I"
+ },
+ {
+  "law": "Sledding streets",
+  "place": "Massachusetts",
+  "status": "On the books",
+  "topic": "Street",
+  "year": "Not stated",
+  "cite": "G.L. c. 85, s. 10A",
+  "says": "Local officials may set aside streets and hours for coasting on sleds.",
+  "source_url": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXIV/Chapter85/Section10A"
+ },
+ {
+  "law": "Asking drivers for money",
+  "place": "Massachusetts",
+  "status": "On the books",
+  "topic": "Street",
+  "year": "1930",
+  "cite": "G.L. c. 85, s. 17A",
+  "says": "Still printed with a fine of up to $50. The Supreme Judicial Court struck the whole section down in Massachusetts Coalition for the Homeless v. Fall River (2020).",
+  "source_url": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXIV/Chapter85/Section17A"
+ },
+ {
+  "law": "Official state muffin",
+  "place": "Massachusetts",
+  "status": "On the books",
+  "topic": "Odd",
+  "year": "1986",
+  "cite": "G.L. c. 2, s. 28",
+  "says": "Names the corn muffin, after fourth graders in Brookline asked for it.",
+  "source_url": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleI/Chapter2/Section28"
+ }
+]

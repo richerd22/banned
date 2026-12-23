@@ -1,0 +1,86 @@
+[
+ {
+  "date": "1653",
+  "label": "Sunday drinking and sport outlawed",
+  "detail": "The Massachusetts Bay Colony forbids both on the Lord's day.",
+  "source_url": "https://www.law.cornell.edu/supremecourt/text/366/617",
+  "era": "1620-1799"
+ },
+ {
+  "date": "1821",
+  "label": "Fanny Hill prosecuted",
+  "detail": "Commonwealth v. Holmes, generally regarded as the first recorded suppression of a literary work for obscenity in the country.",
+  "source_url": "https://www.law.cornell.edu/supremecourt/text/383/413",
+  "era": "1800-1919"
+ },
+ {
+  "date": "1878-05-28",
+  "label": "Vice society formed at Park Street Church",
+  "detail": "The group later renames itself the Watch and Ward Society.",
+  "source_url": "https://masshist.org/beehiveblog/2023/08/censorship-in-boston",
+  "era": "1800-1919"
+ },
+ {
+  "date": "1882-03-01",
+  "label": "Leaves of Grass threatened",
+  "detail": "The Suffolk district attorney warns Whitman's Boston publisher.",
+  "source_url": "https://www.unm.edu/~unmvclib/handouts/bannedboston.pdf",
+  "era": "1800-1919"
+ },
+ {
+  "date": "1926-04-05",
+  "label": "Mencken arrested on the Common",
+  "detail": "He sells a magazine the Watch and Ward had condemned, on purpose, and is acquitted the next day.",
+  "source_url": "https://massmoments.org/moment-details/h-l-mencken-arrested-in-boston.html",
+  "era": "1920-1979"
+ },
+ {
+  "date": "1928-11-06",
+  "label": "Voters allow Sunday sports",
+  "detail": "Question 1 passes, 803,281 to 467,550.",
+  "source_url": "https://www.sec.state.ma.us/divisions/elections/research-and-statistics/balmresults.htm",
+  "era": "1920-1979"
+ },
+ {
+  "date": "1961-05-29",
+  "label": "Supreme Court upholds the Sunday laws",
+  "detail": "Gallagher v. Crown Kosher Super Market comes out of Springfield.",
+  "source_url": "https://www.law.cornell.edu/supremecourt/text/366/617",
+  "era": "1920-1979"
+ },
+ {
+  "date": "1970-04-10",
+  "label": "Hair closes at the Wilbur",
+  "detail": "The cast shuts the show instead of making court-ordered cuts.",
+  "source_url": "https://law.counselstack.com/opinion/p-b-i-c-inc-v-byrne-mad-1970",
+  "era": "1920-1979"
+ },
+ {
+  "date": "1983-03-27",
+  "label": "Stores open on Sunday",
+  "detail": "Shops open after the legislature repeals the general ban on Sunday retail.",
+  "source_url": "https://csmonitor.com/1983/0328/032819.html",
+  "era": "1980-now"
+ },
+ {
+  "date": "2000-10-23",
+  "label": "Tattoo ban struck down",
+  "detail": "In Lanphear v. Commonwealth, a Superior Court judge rules the ban unconstitutional.",
+  "source_url": "https://aclu.org/news/massachusetts-tattooing-ban-declared-unconstitutional",
+  "era": "1980-now"
+ },
+ {
+  "date": "2023-01-01",
+  "label": "Sunday premium pay ends",
+  "detail": "The last step of a phase-out signed in June 2018.",
+  "source_url": "https://www.mass.gov/guides/working-on-sundays-and-holidays-blue-laws",
+  "era": "1980-now"
+ },
+ {
+  "date": "2026-08-10",
+  "label": "Freedom to read law signed",
+  "detail": "Challenged school library books stay on shelves during review.",
+  "source_url": "https://www.masslib.org/uploads/1/4/9/3/149300941/press_release_8-11-2026.pdf",
+  "era": "1980-now"
+ }
+]

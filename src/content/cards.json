@@ -1,0 +1,226 @@
+[
+ {
+  "c": "Jaywalking costs one dollar.",
+  "r": true,
+  "s": "On the books",
+  "w": "It goes up to $2 on the fourth offense in a year.",
+  "k": "c. 90, s. 18A",
+  "u": "/street/"
+ },
+ {
+  "c": "A horse pulling a sleigh needs three bells.",
+  "r": true,
+  "s": "On the books",
+  "w": "At least three, on the harness. The law names no fine.",
+  "k": "c. 89, s. 3",
+  "u": "/animals/"
+ },
+ {
+  "c": "Roosters are not allowed in bakeries.",
+  "r": true,
+  "s": "On the books",
+  "w": "No animals or fowls of any kind.",
+  "k": "c. 94, s. 9I",
+  "u": "/basics/"
+ },
+ {
+  "c": "You can't give away a goldfish as a fair prize.",
+  "r": true,
+  "s": "On the books",
+  "w": "A court ruled in 1981 that a goldfish is an animal.",
+  "k": "c. 272, s. 80F",
+  "u": "/animals/"
+ },
+ {
+  "c": "You can be fined for playing the national anthem as dance music.",
+  "r": true,
+  "s": "On the books",
+  "w": "Up to $100, since 1917.",
+  "k": "c. 264, s. 9",
+  "u": "/street/"
+ },
+ {
+  "c": "Nobody can sell a water pistol in Marlborough.",
+  "r": true,
+  "s": "Local rule",
+  "w": "Slingshots and bean blowers are out, too.",
+  "k": "City Code s. 619-1",
+  "u": "/basics/"
+ },
+ {
+  "c": "Fortune tellers need a license.",
+  "r": true,
+  "s": "On the books",
+  "w": "The default fee is $2.",
+  "k": "c. 140, s. 185I",
+  "u": "/permits/"
+ },
+ {
+  "c": "The state has an official muffin.",
+  "r": true,
+  "s": "On the books",
+  "w": "Corn, since 1986. Fourth graders asked for it.",
+  "k": "c. 2, s. 28",
+  "u": "/now/"
+ },
+ {
+  "c": "Celebrating Christmas once cost you five shillings.",
+  "r": true,
+  "s": "Repealed",
+  "w": "From 1659 to 1681.",
+  "k": "Read about it",
+  "u": "/puritans/"
+ },
+ {
+  "c": "Sparklers are illegal.",
+  "r": true,
+  "s": "On the books",
+  "w": "They count as fireworks, and the public can't have those.",
+  "k": "c. 148, s. 39",
+  "u": "/permits/"
+ },
+ {
+  "c": "A restaurant has to tell you when the butter is margarine.",
+  "r": true,
+  "s": "On the books",
+  "w": "By sign or menu, in type at least 24 points tall.",
+  "k": "c. 94, s. 58",
+  "u": "/animals/"
+ },
+ {
+  "c": "Blasphemy can get you a year in jail.",
+  "r": true,
+  "s": "On the books",
+  "w": "Still printed, along with a $300 fine.",
+  "k": "c. 272, s. 36",
+  "u": "/house/"
+ },
+ {
+  "c": "A bar can't put more than two drinks in front of you at once.",
+  "r": true,
+  "s": "On the books",
+  "w": "It is part of the same rule that killed happy hour in 1984.",
+  "k": "204 CMR 4.03",
+  "u": "/bar/"
+ },
+ {
+  "c": "A Boston bar needs a license for its jukebox.",
+  "r": true,
+  "s": "Local rule",
+  "w": "Its televisions and ping pong tables, too.",
+  "k": "See the fees",
+  "u": "/permits/"
+ },
+ {
+  "c": "Taverns were once fined for allowing shuffleboard.",
+  "r": true,
+  "s": "Repealed",
+  "w": "Twenty shillings for the keeper, five for each player.",
+  "k": "Read about it",
+  "u": "/puritans/"
+ },
+ {
+  "c": "Ducklings are sold in lots of 24 or more until May.",
+  "r": true,
+  "s": "On the books",
+  "w": "And none of them may be dyed.",
+  "k": "c. 272, s. 80D",
+  "u": "/animals/"
+ },
+ {
+  "c": "Several women living together legally make a brothel.",
+  "r": false,
+  "s": "Never a law",
+  "w": "The brothel statute has no head count, with or without booze in the house.",
+  "k": "c. 272, s. 24",
+  "u": "/house/"
+ },
+ {
+  "c": "A Boston bar can't serve you a shot.",
+  "r": false,
+  "s": "Not found",
+  "w": "The state's drink rules and Boston's licensing rules never mention shots.",
+  "k": "What bars do have",
+  "u": "/bar/"
+ },
+ {
+  "c": "No gorillas in the back seat.",
+  "r": false,
+  "s": "Never a law",
+  "w": "A state law librarian went looking in 2014 and called it an urban myth.",
+  "k": "Read about it",
+  "u": "/basics/"
+ },
+ {
+  "c": "You need a license to wear a goatee.",
+  "r": false,
+  "s": "Not found",
+  "w": "It was in a joke email by 1996, with no citation.",
+  "k": "Read about it",
+  "u": "/basics/"
+ },
+ {
+  "c": "It's illegal to snore with the windows open.",
+  "r": false,
+  "s": "Not found",
+  "w": "Everybody repeats it. Nobody cites it.",
+  "k": "Read about it",
+  "u": "/basics/"
+ },
+ {
+  "c": "Mourners at a wake may eat only three sandwiches.",
+  "r": false,
+  "s": "Not found",
+  "w": "But an old act really did ban scarves, rings, wine and rum at funerals.",
+  "k": "Read about it",
+  "u": "/basics/"
+ },
+ {
+  "c": "Tomatoes are banned from clam chowder.",
+  "r": false,
+  "s": "Never a law",
+  "w": "The famous bill was a stunt in Maine in 1939.",
+  "k": "Read about it",
+  "u": "/animals/"
+ },
+ {
+  "c": "Boston once banned baths without a doctor's note.",
+  "r": false,
+  "s": "Never a law",
+  "w": "H.L. Mencken made it up in 1917 and confessed in 1926.",
+  "k": "Read about it",
+  "u": "/basics/"
+ },
+ {
+  "c": "Boston taxis have to carry a bale of hay.",
+  "r": false,
+  "s": "Not found",
+  "w": "It isn't in the city's taxi rules or its traffic rules.",
+  "k": "Read about it",
+  "u": "/street/"
+ },
+ {
+  "c": "No peanuts in church.",
+  "r": false,
+  "s": "Not found",
+  "w": "Disturbing a service is a crime. Snacks don't come up.",
+  "k": "c. 272, s. 38",
+  "u": "/animals/"
+ },
+ {
+  "c": "Cows are banned from Boston Common.",
+  "r": true,
+  "s": "Local rule",
+  "w": "The mayor threw them out in 1830.",
+  "k": "Read about it",
+  "u": "/street/"
+ },
+ {
+  "c": "Duels are legal on Sunday if the governor shows up.",
+  "r": false,
+  "s": "Never a law",
+  "w": "A fatal duel is murder, and there is no governor clause.",
+  "k": "c. 265, s. 3",
+  "u": "/basics/"
+ }
+]

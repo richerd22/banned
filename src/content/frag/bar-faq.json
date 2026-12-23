@@ -1,0 +1,42 @@
+[
+ {
+  "q": "Is happy hour illegal in Massachusetts?",
+  "a": "Yes. A 1984 state regulation, 204 CMR 4.00, bans free drinks, daily drink discounts and unlimited drinks for a fixed price. It was still in force on December 17, 2026.",
+  "section": "bar"
+ },
+ {
+  "q": "Can you order a shot in Boston?",
+  "a": "Yes, as far as published rules go. Neither state regulations nor Boston's Licensing Board rules mention shots. They do limit each person to two drinks at a time, and state law bars serving anyone who is intoxicated.",
+  "section": "bar"
+ },
+ {
+  "q": "What time do bars close in Boston?",
+  "a": "Alcohol sales end by 2 a.m. under state law. A 3 a.m. option ran in summer 2026 and expired July 31. On December 9, 2026, the City Council voted to seek a permanent one, which needs state approval.",
+  "section": "bar"
+ },
+ {
+  "q": "Can Boston bars accept out-of-state licenses?",
+  "a": "Yes. Since April 8, 2025, a valid driver's license from another state has been on the list of IDs a bar can reasonably rely on. Each bar still sets its own ID policy.",
+  "section": "bar"
+ },
+ {
+  "q": "Is there a Massachusetts law that says a group of women living together is a brothel?",
+  "a": "No. The state's law librarians couldn't find one, and the brothel statute mentions neither a number of residents nor their relationship.",
+  "section": "house"
+ },
+ {
+  "q": "How many students can share an apartment in Boston?",
+  "a": "Boston's zoning code doesn't treat five or more full-time undergraduates as a family, so the limit is four. It applies to students of any sex.",
+  "section": "house"
+ },
+ {
+  "q": "Is adultery illegal in Massachusetts?",
+  "a": "No. Adultery and fornication were repealed as crimes by a law signed in July 2018.",
+  "section": "house"
+ },
+ {
+  "q": "Is blasphemy still illegal in Massachusetts?",
+  "a": "The law is still printed as chapter 272, section 36. The Senate voted on July 24, 2025, to repeal it, and as of October 2026 the House had not passed the bill.",
+  "section": "house"
+ }
+]

@@ -1,0 +1,518 @@
+[
+ {
+  "term": "204 CMR 4.00",
+  "definition": "The state regulation known as the happy hour rule. It bans free drinks, daily discounts, unlimited drinks for a set price and drinking contests at bars and restaurants.",
+  "section": "bar",
+  "source_url": "https://www.mass.gov/files/documents/2017/10/02/204cmr4.pdf"
+ },
+ {
+  "term": "ABCC",
+  "definition": "The Alcoholic Beverages Control Commission, the state agency created in 1933 that approves licenses and enforces alcohol rules alongside local boards.",
+  "section": "bar",
+  "source_url": "https://www.mass.gov/info-details/background-license-to-pour-access-equity-in-massachusetts-liquor-licensing-report"
+ },
+ {
+  "term": "Attainder",
+  "definition": "The loss of legal rights that came with a capital conviction. Reversing it cleared the person's name in law.",
+  "section": "puritans",
+  "source_url": "https://salem.lib.virginia.edu/n173.html"
+ },
+ {
+  "term": "Automatic amusement device",
+  "definition": "The legal name for a coin- or token-operated game such as pinball.",
+  "section": "permits",
+  "source_url": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXX/Chapter140/Section177A"
+ },
+ {
+  "term": "Banned in Boston",
+  "definition": "A 1920s catchphrase for books pulled from sale in Boston, which often helped them sell elsewhere.",
+  "section": "basics",
+  "source_url": "https://library.bu.edu/banned/boston"
+ },
+ {
+  "term": "Blasphemy",
+  "definition": "Reviling God or scripture. Still a crime in print under c. 272, s. 36, with up to a year in jail or a $300 fine.",
+  "section": "basics",
+  "source_url": "https://malegislature.gov/Laws/GeneralLaws/PartIV/TitleI/Chapter272/Section36"
+ },
+ {
+  "term": "Blue law",
+  "definition": "A law limiting what can be done or sold on Sundays and holidays.",
+  "section": "sunday",
+  "source_url": "https://mastatelibrary.blogspot.com/2019/04/colonial-laws-and-blue-laws.html"
+ },
+ {
+  "term": "Body of Liberties",
+  "definition": "The colony's 1641 list of rights, limits and capital crimes.",
+  "section": "puritans",
+  "source_url": "https://history.hanover.edu/texts/masslib.html"
+ },
+ {
+  "term": "By request",
+  "definition": "A note on a bill meaning the sponsor filed it for a constituent and may not agree with it.",
+  "section": "now",
+  "source_url": "https://www.mass.gov/doc/the-legislative-process-0/download"
+ },
+ {
+  "term": "Bylaw",
+  "definition": "A law made by a town at town meeting. The Attorney General reviews it before it takes effect.",
+  "section": "basics",
+  "source_url": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleVII/Chapter40/Section32"
+ },
+ {
+  "term": "BYOB permit",
+  "definition": "Boston's permit letting small restaurants without a liquor license allow customers to bring beer or wine, from 5 to 11 p.m.",
+  "section": "bar",
+  "source_url": "https://www.boston.gov/sites/default/files/file/2023/08/Application%20for%20BYOB%208.2023.pdf"
+ },
+ {
+  "term": "Certificate of competency",
+  "definition": "The state credential a person needs to run pyrotechnic effects.",
+  "section": "permits",
+  "source_url": "https://www.mass.gov/doc/motion-picture-tv-production-fire-safety-requirements/download"
+ },
+ {
+  "term": "Certificate of inspection",
+  "definition": "The document that sets a building's legal occupant limit. Crowd manager numbers are counted from it.",
+  "section": "permits",
+  "source_url": "https://www.mass.gov/doc/mandatory-crowd-managers-daily-fire-and-building-safety-advisory/download"
+ },
+ {
+  "term": "Challenge",
+  "definition": "A formal request to remove or restrict a library book.",
+  "section": "censor",
+  "source_url": "https://www.wbur.org/news/2026/08/11/massachuseets-library-book-ban-law"
+ },
+ {
+  "term": "City censor",
+  "definition": "The informal title of the Boston licensing official who could cost a show its license.",
+  "section": "censor",
+  "source_url": "https://archive.seattletimes.com/archive/20030504/sinnottobit04/richard-sinnott-was-behind-boston-bans"
+ },
+ {
+  "term": "Class 3B and Class 4 lasers",
+  "definition": "The laser classes whose facilities must register with Massachusetts before operating.",
+  "section": "permits",
+  "source_url": "https://www.mass.gov/doc/105-cmr-121-to-control-the-radiation-hazards-of-lasers-laser-systems-and-optical-fiber-communication-systems-utilizing-laser-diode-or-light-emitting-diode-sources/download"
+ },
+ {
+  "term": "Closed season",
+  "definition": "A time when hunting is barred. In Massachusetts it includes every Sunday.",
+  "section": "sunday",
+  "source_url": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXIX/Chapter131/Section57"
+ },
+ {
+  "term": "CMR",
+  "definition": "Code of Massachusetts Regulations: rules written by state agencies, which carry the force of law.",
+  "section": "basics",
+  "source_url": "https://www.mass.gov/info-details/learn-about-the-code-of-massachusetts-regulations"
+ },
+ {
+  "term": "Coasting",
+  "definition": "Sledding downhill. Local officials can set aside streets for it.",
+  "section": "now",
+  "source_url": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXIV/Chapter85/Section10A"
+ },
+ {
+  "term": "Combat Zone",
+  "definition": "The nickname of the adult district on lower Washington Street, zoned as such in 1974.",
+  "section": "censor",
+  "source_url": "https://bankerandtradesman.com/this-month-in-history-boston-sets-up-the-combat-zone/"
+ },
+ {
+  "term": "Common night walker",
+  "definition": "Old wording in Chapter 272 that a 2025 Senate bill would delete.",
+  "section": "now",
+  "source_url": "https://malegislature.gov/Bills/194/S2564.Html"
+ },
+ {
+  "term": "Conference committee",
+  "definition": "House and Senate negotiators who settle two versions of one bill.",
+  "section": "sunday",
+  "source_url": "https://www.mspca.org/animal-policy/sunday-hunting/"
+ },
+ {
+  "term": "Crime against nature",
+  "definition": "An old statutory phrase in Chapter 272, Section 34. The Supreme Judicial Court said in 2002 that it does not cover private, consensual conduct between adults.",
+  "section": "now",
+  "source_url": "https://caselaw.findlaw.com/court/ma-supreme-judicial-court/1077259.html"
+ },
+ {
+  "term": "Crowd manager",
+  "definition": "A trained person, 21 or older, who must be on site at larger bars and clubs to keep exits clear and numbers legal.",
+  "section": "permits",
+  "source_url": "https://www.mass.gov/info-details/crowd-manager-requirements-faq"
+ },
+ {
+  "term": "Dry town",
+  "definition": "A town whose voters don't allow alcohol sales. The state lists eight.",
+  "section": "bar",
+  "source_url": "https://www.mass.gov/doc/drytowns/download"
+ },
+ {
+  "term": "Ducking stool",
+  "definition": "A seat used to dip an offender in water. The 1672 order on scolds allowed it.",
+  "section": "puritans",
+  "source_url": "https://gutenberg.org/cache/epub/16419/pg16419-images.html"
+ },
+ {
+  "term": "Evacuation Day",
+  "definition": "March 17, a legal holiday in Suffolk County only.",
+  "section": "sunday",
+  "source_url": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleI/Chapter4/Section7"
+ },
+ {
+  "term": "Exemption",
+  "definition": "One of the 55 numbered activities allowed on Sunday despite the general ban.",
+  "section": "sunday",
+  "source_url": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXX/Chapter136/Section6"
+ },
+ {
+  "term": "Exemption list",
+  "definition": "The state list of wild animals that people may keep without a permit, in 321 CMR 9.01.",
+  "section": "animals",
+  "source_url": "https://www.mass.gov/regulations/321-CMR-900-exemption-list"
+ },
+ {
+  "term": "Fast Day",
+  "definition": "A Puritan-era day of fasting and prayer, abolished in 1894 and replaced by Patriots' Day.",
+  "section": "sunday",
+  "source_url": "https://www.bpl.org/blogs/post/a-brief-history-of-patriots-day/"
+ },
+ {
+  "term": "Firkin",
+  "definition": "A small tub once used for butter. The margarine law still says to label one.",
+  "section": "animals",
+  "source_url": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXV/Chapter94/Section49"
+ },
+ {
+  "term": "Flame effect",
+  "definition": "Fire used as a show effect in front of an audience. The state code bars it indoors in nightclubs and bars.",
+  "section": "permits",
+  "source_url": "https://www.mass.gov/doc/massachusetts-527-cmr-100-2021-edition-effective-may-12-2023/download"
+ },
+ {
+  "term": "Furbearer",
+  "definition": "A wild mammal hunted or trapped for its fur, such as a fox, raccoon, beaver or coyote.",
+  "section": "animals",
+  "source_url": "https://www.mass.gov/news/regulations-to-prohibit-wanton-waste-and-predator-contests-approved"
+ },
+ {
+  "term": "General Court",
+  "definition": "The legislature of colonial Massachusetts, and still the formal name of the state's legislature.",
+  "section": "puritans",
+  "source_url": "https://malegislature.gov/Laws/SessionLaws/Acts/2005/Chapter25"
+ },
+ {
+  "term": "General Laws",
+  "definition": "Massachusetts statutes sorted by subject into chapters and sections, as in c. 272, s. 36.",
+  "section": "basics",
+  "source_url": "https://www.mass.gov/news/massachusetts-legal-literature-in-a-nutshell-primary-source-law"
+ },
+ {
+  "term": "Hackney carriage",
+  "definition": "The old name for a taxi, still used by the Boston police unit that licenses them.",
+  "section": "street",
+  "source_url": "https://police.boston.gov/hackney-carriage-unit-2/"
+ },
+ {
+  "term": "Hawker or peddler",
+  "definition": "A person who sells goods on the move or at outdoor events, under a one-year state license.",
+  "section": "permits",
+  "source_url": "https://www.mass.gov/news/hawkers-and-peddlers"
+ },
+ {
+  "term": "Heart Balm Act",
+  "definition": "Chapter 207, section 47A, which bars lawsuits over a broken promise to marry.",
+  "section": "house",
+  "source_url": "https://www.mass.gov/info-details/massachusetts-law-about-marriage"
+ },
+ {
+  "term": "Home rule",
+  "definition": "The 1966 constitutional change letting cities and towns make their own rules, within limits set by state law.",
+  "section": "basics",
+  "source_url": "https://www.mass.gov/info-details/what-is-home-rule"
+ },
+ {
+  "term": "House of ill fame",
+  "definition": "The phrase chapter 272, section 24 uses for a place people go to for prostitution. It contains no number of residents.",
+  "section": "house",
+  "source_url": "https://malegislature.gov/Laws/GeneralLaws/PartIV/TitleI/Chapter272/Section24"
+ },
+ {
+  "term": "Initiative petition",
+  "definition": "The process that puts a proposed law before voters. Religion is off limits as a subject.",
+  "section": "now",
+  "source_url": "https://www.wgbh.org/news/politics/2026-06-23/rent-control-question-disqualified-due-to-religious-exemption"
+ },
+ {
+  "term": "Law revision commission",
+  "definition": "A proposed permanent panel that would look for outdated laws and suggest repeals.",
+  "section": "now",
+  "source_url": "https://malegislature.gov/Bills/194/H4396.Html"
+ },
+ {
+  "term": "Licensing Board",
+  "definition": "Boston's local authority for alcohol, restaurant, lodging house and dormitory licenses, with its own published rules.",
+  "section": "bar",
+  "source_url": "https://d8-dev2.boston.gov/sites/default/files/embed/r/rules_and_regs_amended.pdf"
+ },
+ {
+  "term": "Lodging house",
+  "definition": "A house where rooms are let to four or more people who aren't close relatives of the person running it. Dormitories and fraternity houses count.",
+  "section": "house",
+  "source_url": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXX/Chapter140/Section22"
+ },
+ {
+  "term": "Lord's day",
+  "definition": "The old statutory name for Sunday.",
+  "section": "sunday",
+  "source_url": "https://www.law.cornell.edu/supremecourt/text/366/617"
+ },
+ {
+  "term": "Nip",
+  "definition": "A bottle of alcohol under two ounces. Some Boston package store licenses carry a \"no nips\" condition.",
+  "section": "bar",
+  "source_url": "https://www.mass.gov/doc/boston-fernandez-brothers-inc-appeal-no-nips-03-23-2016/download"
+ },
+ {
+  "term": "Noisy and disorderly house",
+  "definition": "An offense under chapter 272, section 53, that Boston police apply to repeated loud parties. Up to six months in jail, a $200 fine or both.",
+  "section": "house",
+  "source_url": "https://www.bu.edu/dos/a-message-from-the-boston-police-department-august-2026/"
+ },
+ {
+  "term": "Non-live entertainment",
+  "definition": "Boston's license category for recorded sound, jukeboxes, televisions and games such as darts.",
+  "section": "permits",
+  "source_url": "https://www.boston.gov/permitting/permits/annual-entertainment-license"
+ },
+ {
+  "term": "Obscene",
+  "definition": "Under state law, matter that appeals to prurient interest, is patently offensive and lacks serious value, all three.",
+  "section": "censor",
+  "source_url": "https://malegislature.gov/Laws/GeneralLaws/PartIV/TitleI/Chapter272/Section31"
+ },
+ {
+  "term": "Oleomargarine",
+  "definition": "The older legal name for margarine, still used throughout Chapter 94.",
+  "section": "animals",
+  "source_url": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXV/Chapter94/Section49"
+ },
+ {
+  "term": "One-day license",
+  "definition": "A special license under chapter 138, section 14, for an event. In Boston it costs $75 or $150 a day.",
+  "section": "bar",
+  "source_url": "https://www.boston.gov/departments/licensing-board/how-get-special-one-day-alcohol-license"
+ },
+ {
+  "term": "One-day marriage designation",
+  "definition": "A state authorization for a friend or relative to perform a wedding in Massachusetts.",
+  "section": "house",
+  "source_url": "https://www.sec.state.ma.us/OneDayWeb/External/Welcome.aspx"
+ },
+ {
+  "term": "Ordinance",
+  "definition": "A law made by a city. State law gives the word the same meaning as by-law when a city is involved.",
+  "section": "basics",
+  "source_url": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleI/Chapter4/Section7"
+ },
+ {
+  "term": "Package store",
+  "definition": "A shop licensed under chapter 138, section 15, to sell alcohol to take away. One company can hold nine such licenses statewide.",
+  "section": "bar",
+  "source_url": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXX/Chapter138/Section15"
+ },
+ {
+  "term": "Pickle",
+  "definition": "In the clam bait law, the liquid the clams are packed in. A barrel may hold no more than 3 gallons.",
+  "section": "animals",
+  "source_url": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXV/Chapter94/Section85"
+ },
+ {
+  "term": "Pigeon bed",
+  "definition": "A spot set up for catching pigeons in nets. State law protects the netter, not the bird.",
+  "section": "animals",
+  "source_url": "https://malegislature.gov/Laws/GeneralLaws/PartIV/TitleI/Chapter266/Section132"
+ },
+ {
+  "term": "Place of assembly",
+  "definition": "A room or venue where people gather. In Boston a space for 50 or more needs a yearly Fire Department permit.",
+  "section": "permits",
+  "source_url": "https://www.boston.gov/permitting/permits/place-assembly-permit"
+ },
+ {
+  "term": "Pleasure vehicle",
+  "definition": "A vehicle used for personal, recreation or commuting purposes, within a weight limit, under state parkway rules. Some roads are open only to these.",
+  "section": "street",
+  "source_url": "https://www.mass.gov/doc/302-cmr-11-parkways-traffic-and-pedestrian-rules/download"
+ },
+ {
+  "term": "Pouring license",
+  "definition": "A license under chapter 138, section 12, for drinks consumed on the premises, such as at a bar, restaurant, hotel or club.",
+  "section": "bar",
+  "source_url": "https://www.mass.gov/info-details/frequently-asked-questions-retail-licenses-spring-2018"
+ },
+ {
+  "term": "Premium pay",
+  "definition": "Extra pay once required for retail work on Sundays and some holidays. It ended January 1, 2023.",
+  "section": "sunday",
+  "source_url": "https://www.mass.gov/guides/working-on-sundays-and-holidays-blue-laws"
+ },
+ {
+  "term": "Prior restraint",
+  "definition": "Making someone get government approval before they speak, publish or show a film.",
+  "section": "censor",
+  "source_url": "https://law.justia.com/cases/massachusetts/supreme-court/1955/333-mass-58-2.html"
+ },
+ {
+  "term": "Private function",
+  "definition": "An unadvertised, invitation-only event where the host alone pays and guests are charged nothing. It is the exception that allows an open bar.",
+  "section": "bar",
+  "source_url": "https://www.mass.gov/doc/2009-happy-hour-notice-to-industry/download"
+ },
+ {
+  "term": "Private tidelands",
+  "definition": "The strip between high and low tide, presumed to belong to the upland owner but open to the public for fishing, fowling and navigation.",
+  "section": "street",
+  "source_url": "https://mass.gov/eea/agencies/czm/program-areas/public-access-and-coast-guide/public-rights/"
+ },
+ {
+  "term": "Private way",
+  "definition": "A street the city does not maintain. Owners handle upkeep, snow and parking rules.",
+  "section": "street",
+  "source_url": "https://www.boston.gov/departments/public-works/public-vs-private-ways"
+ },
+ {
+  "term": "Quota",
+  "definition": "The limit on how many liquor licenses a city or town may issue. Most follow a population formula; Boston has its own fixed numbers in state law.",
+  "section": "bar",
+  "source_url": "https://www.mass.gov/info-details/background-license-to-pour-access-equity-in-massachusetts-liquor-licensing-report"
+ },
+ {
+  "term": "Right of free petition",
+  "definition": "The right of the people to ask the legislature to act, in Article 19 of the state constitution.",
+  "section": "now",
+  "source_url": "https://www.mass.gov/news/massachusetts-declaration-of-rights-article-19"
+ },
+ {
+  "term": "Rod",
+  "definition": "An old unit of length, 16 1/2 feet. The pigeon law reaches 100 rods, about 550 yards.",
+  "section": "animals",
+  "source_url": "https://malegislature.gov/Laws/GeneralLaws/PartIV/TitleI/Chapter266/Section132"
+ },
+ {
+  "term": "Rotary",
+  "definition": "The local word for a traffic circle. Entering drivers yield to vehicles already in it.",
+  "section": "street",
+  "source_url": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXIV/Chapter89/Section8"
+ },
+ {
+  "term": "Section 183A",
+  "definition": "The part of General Laws chapter 140 that requires a license for concerts, dances and shows in licensed bars, restaurants and hotels.",
+  "section": "permits",
+  "source_url": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXX/Chapter140/Section183A"
+ },
+ {
+  "term": "Session law",
+  "definition": "A single act as passed, given a chapter number in the order it was adopted that year.",
+  "section": "basics",
+  "source_url": "https://www.mass.gov/news/massachusetts-legal-literature-in-a-nutshell-primary-source-law"
+ },
+ {
+  "term": "Social district",
+  "definition": "A marked outdoor area where drinks bought from participating bars could be carried in summer 2026. Boston's two ran from June 19 to July 31, 2026.",
+  "section": "bar",
+  "source_url": "https://boston.gov/news/two-downtown-social-districts-announced-through-july-31"
+ },
+ {
+  "term": "Social host liability",
+  "definition": "The principle that a host who serves alcohol, or controls the supply, can be sued when a drunk guest hurts someone. In 2012 the state's high court declined to extend it to an underage host who didn't supply the alcohol.",
+  "section": "house",
+  "source_url": "https://massachusettssupremecourtopinions.justia.com/2012/02/"
+ },
+ {
+  "term": "Space saver",
+  "definition": "An object left in a shoveled parking spot to hold it. Boston allows them for 48 hours after a snow emergency ends.",
+  "section": "street",
+  "source_url": "https://boston.gov/winter"
+ },
+ {
+  "term": "Special act",
+  "definition": "A state law for one city or town, needed for things local government can't do alone, such as extra liquor licenses.",
+  "section": "basics",
+  "source_url": "https://www.mass.gov/info-details/what-is-home-rule"
+ },
+ {
+  "term": "Statewide approval",
+  "definition": "The state labor department sign-off that a store needs before a local holiday permit counts.",
+  "section": "sunday",
+  "source_url": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXX/Chapter136/Section15"
+ },
+ {
+  "term": "Storrowing",
+  "definition": "Getting a too-tall truck stuck under a bridge on Storrow Drive or a nearby river road.",
+  "section": "street",
+  "source_url": "https://www.mass.gov/news/dcr-launches-annual-storrowing-public-awareness-campaign-ahead-of-move-in-day-in-greater-boston"
+ },
+ {
+  "term": "Sumptuary law",
+  "definition": "A law limiting what people may wear or spend by rank or wealth, such as the 1651 lace rule.",
+  "section": "puritans",
+  "source_url": "https://www.constitution.org/primarysources/sumptuary.html"
+ },
+ {
+  "term": "Text Amendment 346",
+  "definition": "The March 12, 2008, change to Boston's zoning code that stops five or more full-time undergraduates from counting as a family.",
+  "section": "house",
+  "source_url": "https://www.mass.gov/doc/roommate-limitations-in-boston-text-amendment-no-346/download"
+ },
+ {
+  "term": "Tithingman",
+  "definition": "A neighborhood officer in charge of about 10 families' conduct, drinking and churchgoing.",
+  "section": "puritans",
+  "source_url": "https://reformedreader.org/puritans/sabbath.puritan.newengland/sabbath.puritan.newengland.chapter6.htm"
+ },
+ {
+  "term": "Traveling animal act",
+  "definition": "A performance for which a covered animal is hauled to, from or between locations in a truck, trailer or railway car.",
+  "section": "animals",
+  "source_url": "https://malegislature.gov/Laws/SessionLaws/Acts/2024/Chapter168"
+ },
+ {
+  "term": "Variance",
+  "definition": "Permission from a local agency to depart from a rule, such as allowing dogs on a patio.",
+  "section": "animals",
+  "source_url": "https://www.boston.gov/sites/default/files/file/2023/06/Dog%20on%20the%20Patio%20guidelines%2C%20checklist%20and%20variance%206%205%2023%20final_0.pdf"
+ },
+ {
+  "term": "Void for vagueness",
+  "definition": "What a court calls a law too unclear to tell people what it forbids.",
+  "section": "now",
+  "source_url": "https://www.law.cornell.edu/supremecourt/text/415/566"
+ },
+ {
+  "term": "Voluntariness",
+  "definition": "The rule that a covered store cannot make staff work a Sunday or certain holidays, or punish a refusal.",
+  "section": "sunday",
+  "source_url": "https://www.mass.gov/guides/working-on-sundays-and-holidays-blue-laws"
+ },
+ {
+  "term": "Votive",
+  "definition": "A small candle in a holder. Boston restaurants can use them without a candle permit if they follow Fire Department limits.",
+  "section": "permits",
+  "source_url": "https://www.boston.gov/sites/default/files/document-file-11-2016/copy_of_candle_instructions_and_permit_application_version_11-16_0.pdf"
+ },
+ {
+  "term": "Wassailing",
+  "definition": "Going to wealthy houses at Christmas expecting gifts. A main reason the Puritans disliked the holiday.",
+  "section": "puritans",
+  "source_url": "https://www.wbur.org/news/2022/12/24/mass-holiday-feasts-puritans-christmas-celebration-ban"
+ },
+ {
+  "term": "Watch and Ward Society",
+  "definition": "The private Boston group, founded in 1878, that policed books, shows and gambling.",
+  "section": "censor",
+  "source_url": "https://masshist.org/beehiveblog/2023/08/censorship-in-boston"
+ }
+]

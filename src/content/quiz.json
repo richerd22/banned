@@ -1,0 +1,122 @@
+[
+ {
+  "q": "How many women living together make a brothel under Massachusetts law?",
+  "options": [
+   "Three",
+   "Four",
+   "Six",
+   "There is no number"
+  ],
+  "answer": 3,
+  "why": "The statute turns on what happens in the house, not on who lives there.",
+  "section": "house"
+ },
+ {
+  "q": "What is the most drinks a Massachusetts bar can serve one person at a time?",
+  "options": [
+   "One",
+   "Two",
+   "Three",
+   "No limit"
+  ],
+  "answer": 1,
+  "why": "Same rule that ended happy hour.",
+  "section": "bar"
+ },
+ {
+  "q": "Who made up the story that Boston banned bathing?",
+  "options": [
+   "Mark Twain",
+   "H.L. Mencken",
+   "A soap company",
+   "The mayor"
+  ],
+  "answer": 1,
+  "why": "He published it in 1917 and confessed in 1926.",
+  "section": "basics"
+ },
+ {
+  "q": "What did a court decide about the Brockton Fair in 1981?",
+  "options": [
+   "Ping-pong is gambling",
+   "A goldfish is an animal",
+   "Bowls are weapons",
+   "Fairs need a doctor"
+  ],
+  "answer": 1,
+  "why": "So it couldn't be handed out as a prize.",
+  "section": "animals"
+ },
+ {
+  "q": "What was the fine for keeping Christmas in 1659?",
+  "options": [
+   "Five shillings",
+   "Ten lashes",
+   "A goose",
+   "Banishment"
+  ],
+  "answer": 0,
+  "why": "The colony dropped the law in 1681.",
+  "section": "puritans"
+ },
+ {
+  "q": "How long can a space saver stay out after a Boston snow emergency?",
+  "options": [
+   "12 hours",
+   "48 hours",
+   "A week",
+   "Until it melts"
+  ],
+  "answer": 1,
+  "why": "The South End and Bay Village don't allow them at all.",
+  "section": "street"
+ },
+ {
+  "q": "Where did Strange Interlude play when Boston's mayor barred it?",
+  "options": [
+   "Providence",
+   "Quincy",
+   "Salem",
+   "Not at all"
+  ],
+  "answer": 1,
+  "why": "A restaurant across the street did very well. It was called Howard Johnson's.",
+  "section": "censor"
+ },
+ {
+  "q": "Which of these can be exempt from the Sunday business ban?",
+  "options": [
+   "Moving bees",
+   "Selling gold",
+   "Printing money",
+   "Nothing"
+  ],
+  "answer": 0,
+  "why": "Clause 34 also covers ice and Irish moss.",
+  "section": "sunday"
+ },
+ {
+  "q": "What must Boston restaurant votives do by 11 p.m.?",
+  "options": [
+   "Move outside",
+   "Go out",
+   "Be replaced",
+   "Nothing"
+  ],
+  "answer": 1,
+  "why": "It is in the Fire Department's candle instructions.",
+  "section": "permits"
+ },
+ {
+  "q": "What is the official state muffin?",
+  "options": [
+   "Blueberry",
+   "Bran",
+   "Corn",
+   "Cranberry"
+  ],
+  "answer": 2,
+  "why": "Fourth graders in Brookline asked for it in 1986.",
+  "section": "now"
+ }
+]

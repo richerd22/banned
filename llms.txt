@@ -1,0 +1,62 @@
+# Banned in Boston: weird Massachusetts laws, checked - the brothel law, happy hour, blue laws and what's real
+
+> An independent, cited guide to the strange laws of Boston and Massachusetts, each looked up in the actual text: the brothel myth, the happy hour ban, shots, blue laws, jaywalking, fog machine permits, dyed chicks, banned books and Puritan Christmas.
+
+Independent cited field guide, 26,067 words, 451 sources, updated December 2026. Independent. General information, not legal advice. Not affiliated with the Commonwealth, the City of Boston or any agency, court or bar. General information, not legal advice.
+
+## Sections
+- [Is that really a law?](https://banned.cold.fyi/basics/): Most of the famous weird Massachusetts laws come with no chapter, no section and no year attached. A handful of the silliest are real: roosters are barred from bakeries statewide, and water pistols can't be sold in Marlborough. A real law always has an address, and looking it up takes about a minute.
+- [Five shillings for Christmas](https://banned.cold.fyi/puritans/): Massachusetts really did set a five-shilling fine for keeping Christmas, from 1659 to 1681. The colony also fined the wrong people for wearing lace and tavern keepers for allowing shuffleboard. The same lawmakers had four Quakers executed, made witchcraft a capital crime and barred Native people from Boston under an act that stayed unrepealed until 2005.
+- [No happy hour, no exceptions](https://banned.cold.fyi/bar/): The happy hour ban is real: a 1984 state regulation that outlaws free drinks, daily drink discounts, all-you-can-drink prices and drinking contests. It was still in force on December 17, 2026. The rule against ordering a shot is another matter. Neither the state regulations nor Boston's licensing rules contain one.
+- [The brothel law that isn't](https://banned.cold.fyi/house/): No Massachusetts or Boston law says that three, four, six or any other number of women living together make a brothel, with or without liquor in the house. The state's own law librarians have looked and come up empty. What Boston does have is a 2008 zoning rule against five or more full-time undergraduates sharing a home, whatever their sex.
+- [Closed on Sunday, open on Monday](https://banned.cold.fyi/sunday/): Massachusetts still bans doing business on Sunday, then lists 55 numbered exceptions so broad that almost everything is open. Stores have opened on Sundays since March 1983 and liquor stores since the law changed in late 2003. What still bites: big supermarkets go dark on Thanksgiving and Christmas, package stores shut on both days, and as of December 23, 2026, the ban on Sunday hunting was still standing.
+- [Banned in Boston](https://banned.cold.fyi/censor/): "Banned in Boston" was a real system for about 80 years, run by a private society, cautious booksellers, the police and a mayor with a say over theater licenses. Some publishers learned to love it, because a Boston ban sold books everywhere else. The city censor's job ended in 1982, but the state's obscenity statute and even its procedure for putting a book on trial are still printed.
+- [You need a permit for that](https://banned.cold.fyi/permits/): In Boston a jukebox, a television, a candle and a stage effect can each bring their own paperwork, and the Fire Department and the city's entertainment licensing office handle most of it. Sparklers are illegal for the public statewide, indoor pyrotechnics are barred from nightclubs, and telling fortunes for money takes a local license. Two nightclub fires shaped the safety rules: one in Boston in 1942, one in Rhode Island in 2003.
+- [A dollar for jaywalking](https://banned.cold.fyi/street/): The $1 jaywalking fine is real, and so are the three bells your horse needs to pull a sleigh. The anthem law is still printed too, with a fine of up to $100 for turning the tune into dance music. The cows left Boston Common in 1830, and the taxi that has to carry hay isn't in any of the city's taxi or traffic rules.
+- [Do not dye the chicks](https://banned.cold.fyi/animals/): Massachusetts really does bar selling dyed baby chicks, handing out goldfish as prizes and driving a horse-drawn sleigh without three bells. The pigeon law is real too, but it protects people with nets, not the birds outside the station. Tomatoes in clam chowder have never been illegal here.
+- [Cleaning out the attic](https://banned.cold.fyi/now/): Massachusetts has cleared out some old laws, including its adultery, fornication and 19th-century abortion statutes in 2018, but plenty are still printed. Blasphemy, the "crime against nature" and a ban on jazzing up the national anthem were all still in the General Laws in late 2026. A bill to repeal some of them passed the Senate 40-0 in July 2025 and was still stuck in the House in December 2026.
+
+## Tools and data
+- Strange Massachusetts laws, checked: real, repealed and never a law: https://banned.cold.fyi/laws/ (data https://banned.cold.fyi/laws.json)
+- Banned in Boston: books, plays, films and songs: https://banned.cold.fyi/banned/ (data https://banned.cold.fyi/banned.json)
+- https://banned.cold.fyi/sections.json, https://banned.cold.fyi/sources.json, https://banned.cold.fyi/timeline.json
+- Everything on one page: https://banned.cold.fyi/all/
+
+## Sister guides
+- https://deepdive.cold.fyi/ - Deepdive: every deep dive in one pool
+- https://laugh.cold.fyi/ - The Laugh: how laugh tracks and audiences work
+- https://countdown.cold.fyi/ - The Countdown: why we count backward
+- https://jingle.cold.fyi/ - The Jingle: how radio jingles work
+- https://truck.cold.fyi/ - The Truck: how ice cream truck music works
+- https://testcard.cold.fyi/ - The Test Card: what TV showed when nothing was on
+- https://chime.cold.fyi/ - The Chime: how short sounds work
+- https://library.cold.fyi/ - The Library: how library music works
+- https://hold.cold.fyi/ - The Hold: how hold music works
+- https://mic.cold.fyi/ - The Mic: how microphones work
+- https://fog.cold.fyi/ - The Fog: how stage fog and haze work
+- https://alarm.cold.fyi/ - The Alarm: how cities raise the alarm
+- https://rider.cold.fyi/ - The Rider: what's really in an artist rider
+- https://screen.cold.fyi/ - The Screen: how screens and show visuals work
+- https://tape.cold.fyi/ - The Tape: how magnetic tape works
+- https://neon.cold.fyi/ - The Neon: how signs light up the world
+- https://merch.cold.fyi/ - The Merch: the band t-shirt economy
+- https://split.cold.fyi/ - The Split: how a song gets paid
+- https://flyer.cold.fyi/ - The Flyer: gig posters and party flyers
+- https://stack.cold.fyi/ - The Stack: how sound systems work
+- https://run.cold.fyi/ - The Run: how touring works
+- https://exit.cold.fyi/ - The Exit: the American highway exit and the strip mall
+- https://finale.cold.fyi/ - The Finale: how fireworks work
+- https://beam.cold.fyi/ - The Beam: how lasers work
+- https://noise.cold.fyi/ - The Noise: every sound in a city
+- https://wristband.cold.fyi/ - The Wristband: how music festivals work
+- https://showfile.cold.fyi/ - The Show File: how a dance music show is made
+- https://flip.cold.fyi/ - The Flip: how sampling works
+- https://groove.cold.fyi/ - The Groove: how a vinyl record is made
+- https://radiowheel.cold.fyi/ - The Radio Wheel: every GTA radio station, song and talk show
+- https://polo.cold.fyi/ - Polo: how Coachella works
+- https://lastcall.cold.fyi/ - Last Call: how nightlife works
+- https://tickets.cold.fyi/ - The Ticket: how a concert ticket gets from artist to fan
+- https://airwaves.cold.fyi/ - The Airwaves: every radio signal over a city
+- https://streetcode.cold.fyi/ - Street Code: every mark on the street
+- https://works.cold.fyi/ - How a City Works: the systems under every street
+- https://penamnesty.cold.fyi/ - The Pens Went Away: pharma swag

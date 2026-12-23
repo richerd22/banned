@@ -1,0 +1,116 @@
+[
+ {
+  "term": "204 CMR 4.00",
+  "definition": "The state regulation known as the happy hour rule. It bans free drinks, daily discounts, unlimited drinks for a set price and drinking contests at bars and restaurants.",
+  "section": "bar",
+  "source_url": "https://www.mass.gov/files/documents/2017/10/02/204cmr4.pdf"
+ },
+ {
+  "term": "ABCC",
+  "definition": "The Alcoholic Beverages Control Commission, the state agency created in 1933 that approves licenses and enforces alcohol rules alongside local boards.",
+  "section": "bar",
+  "source_url": "https://www.mass.gov/info-details/background-license-to-pour-access-equity-in-massachusetts-liquor-licensing-report"
+ },
+ {
+  "term": "Licensing Board",
+  "definition": "Boston's local authority for alcohol, restaurant, lodging house and dormitory licenses, with its own published rules.",
+  "section": "bar",
+  "source_url": "https://d8-dev2.boston.gov/sites/default/files/embed/r/rules_and_regs_amended.pdf"
+ },
+ {
+  "term": "Pouring license",
+  "definition": "A license under chapter 138, section 12, for drinks consumed on the premises, such as at a bar, restaurant, hotel or club.",
+  "section": "bar",
+  "source_url": "https://www.mass.gov/info-details/frequently-asked-questions-retail-licenses-spring-2018"
+ },
+ {
+  "term": "Package store",
+  "definition": "A shop licensed under chapter 138, section 15, to sell alcohol to take away. One company can hold nine such licenses statewide.",
+  "section": "bar",
+  "source_url": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXX/Chapter138/Section15"
+ },
+ {
+  "term": "Quota",
+  "definition": "The limit on how many liquor licenses a city or town may issue. Most follow a population formula; Boston has its own fixed numbers in state law.",
+  "section": "bar",
+  "source_url": "https://www.mass.gov/info-details/background-license-to-pour-access-equity-in-massachusetts-liquor-licensing-report"
+ },
+ {
+  "term": "One-day license",
+  "definition": "A special license under chapter 138, section 14, for an event. In Boston it costs $75 or $150 a day.",
+  "section": "bar",
+  "source_url": "https://www.boston.gov/departments/licensing-board/how-get-special-one-day-alcohol-license"
+ },
+ {
+  "term": "Dry town",
+  "definition": "A town whose voters don't allow alcohol sales. The state lists eight.",
+  "section": "bar",
+  "source_url": "https://www.mass.gov/doc/drytowns/download"
+ },
+ {
+  "term": "Social district",
+  "definition": "A marked outdoor area where drinks bought from participating bars could be carried in summer 2026. Boston's two ran from June 19 to July 31, 2026.",
+  "section": "bar",
+  "source_url": "https://boston.gov/news/two-downtown-social-districts-announced-through-july-31"
+ },
+ {
+  "term": "BYOB permit",
+  "definition": "Boston's permit letting small restaurants without a liquor license allow customers to bring beer or wine, from 5 to 11 p.m.",
+  "section": "bar",
+  "source_url": "https://www.boston.gov/sites/default/files/file/2023/08/Application%20for%20BYOB%208.2023.pdf"
+ },
+ {
+  "term": "Private function",
+  "definition": "An unadvertised, invitation-only event where the host alone pays and guests are charged nothing. It is the exception that allows an open bar.",
+  "section": "bar",
+  "source_url": "https://www.mass.gov/doc/2009-happy-hour-notice-to-industry/download"
+ },
+ {
+  "term": "House of ill fame",
+  "definition": "The phrase chapter 272, section 24 uses for a place people go to for prostitution. It contains no number of residents.",
+  "section": "house",
+  "source_url": "https://malegislature.gov/Laws/GeneralLaws/PartIV/TitleI/Chapter272/Section24"
+ },
+ {
+  "term": "Lodging house",
+  "definition": "A house where rooms are let to four or more people who aren't close relatives of the person running it. Dormitories and fraternity houses count.",
+  "section": "house",
+  "source_url": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXX/Chapter140/Section22"
+ },
+ {
+  "term": "Text Amendment 346",
+  "definition": "The March 12, 2008, change to Boston's zoning code that stops five or more full-time undergraduates from counting as a family.",
+  "section": "house",
+  "source_url": "https://www.mass.gov/doc/roommate-limitations-in-boston-text-amendment-no-346/download"
+ },
+ {
+  "term": "Social host liability",
+  "definition": "The principle that a host who serves alcohol, or controls the supply, can be sued when a drunk guest hurts someone. In 2012 the state's high court declined to extend it to an underage host who didn't supply the alcohol.",
+  "section": "house",
+  "source_url": "https://massachusettssupremecourtopinions.justia.com/2012/02/"
+ },
+ {
+  "term": "Noisy and disorderly house",
+  "definition": "An offense under chapter 272, section 53, that Boston police apply to repeated loud parties. Up to six months in jail, a $200 fine or both.",
+  "section": "house",
+  "source_url": "https://www.bu.edu/dos/a-message-from-the-boston-police-department-august-2026/"
+ },
+ {
+  "term": "Heart Balm Act",
+  "definition": "Chapter 207, section 47A, which bars lawsuits over a broken promise to marry.",
+  "section": "house",
+  "source_url": "https://www.mass.gov/info-details/massachusetts-law-about-marriage"
+ },
+ {
+  "term": "One-day marriage designation",
+  "definition": "A state authorization for a friend or relative to perform a wedding in Massachusetts.",
+  "section": "house",
+  "source_url": "https://www.sec.state.ma.us/OneDayWeb/External/Welcome.aspx"
+ },
+ {
+  "term": "Nip",
+  "definition": "A bottle of alcohol under two ounces. Some Boston package store licenses carry a \"no nips\" condition.",
+  "section": "bar",
+  "source_url": "https://www.mass.gov/doc/boston-fernandez-brothers-inc-appeal-no-nips-03-23-2016/download"
+ }
+]

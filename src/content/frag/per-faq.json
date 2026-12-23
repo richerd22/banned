@@ -1,0 +1,37 @@
+[
+ {
+  "q": "Is jaywalking illegal in Boston?",
+  "a": "Yes. The fine is $1 for each of the first three offenses in a calendar year and $2 after that.",
+  "section": "street"
+ },
+ {
+  "q": "Are sparklers legal in Massachusetts?",
+  "a": "No. State law counts sparklers as fireworks, which the public cannot use, possess or sell. That includes the kind sold for champagne bottles.",
+  "section": "permits"
+ },
+ {
+  "q": "Do you need a permit for a fog machine in Boston?",
+  "a": "The Fire Department has a permit for special effects at shows, films and private functions, but its form does not mention fog, smoke or haze. Ask the Fire Department whether a given machine needs one.",
+  "section": "permits"
+ },
+ {
+  "q": "How long can you use a space saver in Boston?",
+  "a": "Until 48 hours after a declared snow emergency ends. They are banned in the South End and Bay Village.",
+  "section": "street"
+ },
+ {
+  "q": "Do street performers need a permit in Boston?",
+  "a": "No. The city neither requires nor issues them, but performers must follow noise limits and keep ramps, doorways and walkways clear. Playing in MBTA stations takes a $25 permit.",
+  "section": "permits"
+ },
+ {
+  "q": "Can you still graze a cow on Boston Common?",
+  "a": "No. The city banned cows from the Common in 1830.",
+  "section": "street"
+ },
+ {
+  "q": "Do fortune tellers need a license in Massachusetts?",
+  "a": "Yes, if they charge. The license comes from the city or town, and working without one carries a fine of up to $100.",
+  "section": "permits"
+ }
+]
