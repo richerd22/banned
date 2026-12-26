@@ -1,0 +1,95 @@
+{
+ "name": "Banned in Boston",
+ "titles": {
+  "animals": "Strange Massachusetts animal and food laws, checked",
+  "bar": "Boston bar laws: happy hour, shots, last call, IDs",
+  "basics": "Weird Massachusetts laws: which are real and which are fake",
+  "censor": "\"Banned in Boston\": the books, plays and people",
+  "house": "The Boston brothel law myth, roommates and house parties",
+  "now": "Old Massachusetts laws: repealed, dead or still printed",
+  "permits": "What needs a permit in Boston: fog, candles, music, lasers",
+  "puritans": "Puritan laws in Massachusetts: Christmas, lace, witches",
+  "street": "Boston street laws: jaywalking, space savers, Storrow Drive",
+  "sunday": "Massachusetts blue laws: Sundays, holidays and alcohol"
+ },
+ "noticed": [
+  [
+   "They wouldn't bring me a shot",
+   "/bar/#is-it-illegal-to-order-a-shot-in-boston"
+  ],
+  [
+   "No happy hour?",
+   "/bar/#is-happy-hour-really-illegal-in-massachusetts"
+  ],
+  [
+   "My license is from Ohio and they said no",
+   "/bar/#can-a-boston-bar-refuse-an-out-of-state-id"
+  ],
+  [
+   "Six girls can't share a house",
+   "/house/#is-it-illegal-for-a-group-of-women-to-live-together-in-massachusetts"
+  ],
+  [
+   "There's a chair in that parking spot",
+   "/street/#how-long-can-you-use-a-space-saver-in-boston-and-how-fast-do-you-have-"
+  ],
+  [
+   "Another truck lost its roof",
+   "/street/#why-do-trucks-get-stuck-on-storrow-drive-and-why-does-the-pike-still-c"
+  ],
+  [
+   "The supermarket is closed on Thanksgiving",
+   "/sunday/#why-are-supermarkets-closed-on-thanksgiving-and-christmas"
+  ],
+  [
+   "The grocery store has no beer",
+   "/bar/#why-can-t-you-buy-beer-at-most-massachusetts-grocery-stores"
+  ],
+  [
+   "Is there really a gorilla law?",
+   "/basics/#is-it-illegal-to-have-a-gorilla-in-the-back-seat-in-massachusetts"
+  ],
+  [
+   "They canceled Christmas",
+   "/puritans/#was-christmas-really-illegal-in-massachusetts"
+  ],
+  [
+   "Pink chicks",
+   "/animals/#is-it-illegal-to-dye-baby-chicks-in-massachusetts"
+  ],
+  [
+   "Can I bring my cow?",
+   "/street/#can-you-still-graze-a-cow-on-boston-common"
+  ]
+ ],
+ "headings": {
+  "permits": {
+   "what-else-needs-a-permit": "What else needs a permit in Boston?"
+  },
+  "basics": {
+   "which-of-the-silly-ones-are-real": "Which of the silly Massachusetts laws are real?"
+  },
+  "censor": {
+   "who-actually-did-the-banning": "Who actually did the banning in Boston?"
+  }
+ },
+ "also": {},
+ "nextdoor": {
+  "bar": [
+   {
+    "at": "is-happy-hour-really-illegal-in-massachusetts",
+    "name": "Last Call",
+    "url": "https://lastcall.cold.fyi/boston/#why-is-happy-hour-illegal-in-massachusetts",
+    "text": "Why is happy hour illegal in Massachusetts?"
+   }
+  ],
+  "permits": [
+   {
+    "at": "do-you-need-a-permit-for-a-fog-machine-in-boston",
+    "name": "The Fog",
+    "url": "https://fog.cold.fyi/alarms/#do-you-need-a-permit-to-use-a-fog-machine-or-hazer",
+    "text": "Do you need a permit to use a fog machine or hazer?"
+   }
+  ]
+ }
+}
